@@ -6,7 +6,7 @@ import Link from 'next/link'
 import img1 from './../images/123.jpg';
 import img2 from './../images/paris.jpg';
 import Footer from '@/components/footer/footer'
-import img22 from './../images/captura.png'
+import img22 from './../images/portada.jpg'
 import Contact from '@/components/Contact/contact'
 import './globals.scss'
 
@@ -59,7 +59,7 @@ export default function Home() {
       </div>
       <div className="w-full mb-4 flex xl:flex-row flex-col gap-10 items-center xl:items-start justify-around mt-8">
         <Contact />
-        <Image src={img22} alt='img12' width={350} priority={false} />
+        <Image src={img22} alt='img12' width={500} priority={false} />
 
       </div>
 
