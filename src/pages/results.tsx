@@ -1,7 +1,10 @@
 import Footer from "@/components/footer/footer";
 import Header from "@/components/header/header";
 import '../app/globals.scss'
-
+import img1 from './../images/img4.jpg'
+import img2 from './../images/running.jpg'
+import img3 from './../images/wc1.jpg'
+import Image from "next/image";
 export default function Results() {
   return (
     <>
@@ -106,6 +109,12 @@ export default function Results() {
             <b>Triatlón rural Azul,  Arg.</b> - 1ro categoría
           </li>
         </ul>
+
+        <div className="flex flex-col lg:flex-row items-center gap-5 justify-around">
+          <Image src={img1} alt="img1" width={300}></Image>
+          <Image src={img2} alt="img2" width={300}></Image>
+          <Image src={img3} alt="img3" width={300}></Image>
+        </div>
       </div>
       <Footer />
     </>
