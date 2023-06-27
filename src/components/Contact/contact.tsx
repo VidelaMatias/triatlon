@@ -4,7 +4,7 @@ import Link from 'next/link';
 export default function Contact() {
 
   return (
-    <div className="rounded-md border-2 mt-2 min-h-[275px] max-w-5xl block p-10 text-center">
+    <div className="m-8 xl:m-0 rounded-md border-2 mt-2 min-h-[275px] max-w-5xl block p-10 text-center">
       <h1 className="text-2xl mb-6 text-center">Contacto</h1>
       <h3 className="mb-3 text-lg">Si te interesa contactarme, aquí estan mis datos, gracias!</h3>
       <ul>

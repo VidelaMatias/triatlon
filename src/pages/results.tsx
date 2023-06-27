@@ -1,7 +1,113 @@
+import Footer from "@/components/footer/footer";
+import Header from "@/components/header/header";
+import '../app/globals.scss'
 
 export default function Results() {
-    return (
-      <div>Results</div>
-    )
-  }
-  
+  return (
+    <>
+      <Header />
+      <div className="p-5 lg:p-20 results">
+        <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
+
+        <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
+        <ul>
+          <li>
+            <b>Duatlon Sprint Rauch, Arg.</b> - 7mo general - 3ro categoría
+          </li>
+          <li> <b>21K Infinity Tandil, Arg.</b> - 4to general</li>
+          <li><b>Duatlón Rural Sprint Postas Rauch, Arg.</b> - 1ro general</li>
+          <li><b>21k Cardos Tandil, Arg.</b> - 2do general</li>
+          <li> <b>5k Roma, Francia</b>  1ro general</li>
+          <li><b>Maratón Paris, Francia</b> - top 600 - Tiempo 2h 47&apos;</li>
+          <li> <b>Triatlón Half de la costa Viedma, Arg.</b> - 20 general - 3ro categoría</li>
+          <li> <b>Triatlón Short Tandil, Arg.</b> - 11 general - 1ro categoría</li>
+          <li> <b>Half Ironman 70.3 Pucon, Chile</b> - 21 general - 4to categoría - <b>Clasificación al World Championship IM 70.3 Lahti, Finlandia</b></li>
+        </ul>
+
+        <h3 className="text-2xl mb-2 text-slate-600 font-bold">2022</h3>
+        <ul>
+          <li>
+            <b>Half Ironman 70.3 Cozumel, Mexico</b> - 9no general - 7mo categoría
+          </li>
+          <li>
+            <b>Duatlón Sprint Rosas, Arg.</b> - 3ro general
+          </li>
+          <li>
+            <b>5k Boca Azul, Arg.</b> - 4to general
+          </li>
+          <li>
+            <b>Maratón Rosario, Arg.</b> - 21 general - 4to categoría - Tiempo 2h 51&apos;
+          </li>
+          <li>
+            <b>5k Reinventar Tandil, Arg.</b> - 1 general
+          </li>
+          <li>
+            <b>10k Cesuar Azul, Arg.</b> - 2do categoría
+          </li>
+          <li>
+            <b>Duatlón Batalla de los duatletas Miramar, Arg.</b> - 11 general - 1ro categoría
+          </li>
+          <li>
+            <b>21k Buenos Aires, Arg.</b> - 342 general - Tiempo 1h 16&apos;
+          </li>
+          <li>
+            <b>Triatlón Sprint Mar del Plata, Arg.</b> - 8vo general - 1ro categoría
+          </li>
+          <li>
+            <b>Triatlón rural Rauch, Arg.</b> - 5to general - 2do categoría
+          </li>
+          <li>
+            <b>Triatlón Sprint Tandil, Arg.</b> - 20 general - 1ro categoría
+          </li>
+          <li>
+            <b>10k Necochea, Arg.</b> - 9no general - 4to categoría
+          </li>
+        </ul>
+
+        <h3 className="text-2xl mb-2 text-slate-600 font-bold">2021</h3>
+        <ul>
+          <li>
+            <b>Triatlón Half Mar del plata, Arg.</b> - 2do categoría
+          </li>
+          <li>
+            <b>Maratón Buenos Aires, Arg.</b> - Tiempo 3h 02&apos;
+          </li>
+          <li>
+            <b>5k Jano por Todos Tandil, Arg.</b> - 3ro general
+          </li>
+          <li>
+            <b>5k Andaa Azul, Arg.</b> - 3 general
+          </li>
+          <li>
+            <b>Duatlón rural Azul, Arg.</b> - 5to general - 1ro categoría
+          </li>
+          <li>
+            <b>Triatlón rural Crel. Pringles, Arg.</b> - 3ro categoría
+          </li>
+          <li>
+            <b>Triatlón Sprint Tandil, Arg.</b> - 13 general - 1ro categoría
+          </li>
+          <li>
+            <b>Triatlón Sprint Azul, Arg.</b> - 4to categoría
+          </li>
+          <li>
+            <b></b>
+          </li>
+        </ul>
+        <h3 className="text-2xl mb-2 text-slate-600 font-bold">2019</h3>
+        <ul>
+          <li>
+            <b>Maratón Mar del Plata,  Arg.</b> - Tiempo 3h 45&apos;
+          </li>
+          <li>
+            <b>Duatlón rural Tapalqué,  Arg.</b> - 2ro categoría
+          </li>
+          <li>
+            <b>Triatlón rural Azul,  Arg.</b> - 1ro categoría
+          </li>
+        </ul>
+      </div>
+      <Footer />
+    </>
+  )
+}

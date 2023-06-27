@@ -2,51 +2,58 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
-
+html,
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+  font-family: 'Nunito', sans-serif;
+  line-height: 1.6;
+  @apply h-full font-normal text-lg m-0 p-0 text-black;
+}
+
+div#__next {
+  height: 100%;
 }
 
 .layout-background {
-  background-image: linear-gradient(#062132, #133745, #193f4c, #23525c, #133745, #062132);
+  background-image: linear-gradient(
+    #062132,
+    #133745,
+    #193f4c,
+    #23525c,
+    #133745,
+    #062132
+  );
 }
 
-.container-body {
-  height: 9000px;
- }
- 
- .bg-container {
+.mobile-menu {
+  @apply bg-white absolute top-16 right-3;
+}
+
+.bg-container {
   position: relative;
   width: 70% !important;
   height: 600px;
   margin: auto;
   margin-top: 55%;
- }
- .bg-container h1 {
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 150px;
-  font-size: 70px;
- }
- 
+}
+
+.biography p {
+  @apply text-base text-slate-500 m-4;
+}
+.results {
+  ul {
+    margin-left: 10px;
+    li {
+      list-style: circle;
+      @apply m-4 text-base;
+    }
+  }
+}
+/*table*/
+table {
+  border: 1px solid gray;
+  th,
+  td {
+    border: 2px solid grey;
+    padding: 6px;
+  }
+}
