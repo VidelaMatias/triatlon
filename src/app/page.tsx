@@ -6,7 +6,7 @@ import Link from 'next/link'
 import img1 from './../images/123.jpg';
 import img2 from './../images/paris.jpg';
 import Footer from '@/components/footer/footer'
-import img22 from './../images/Captura.png'
+import img22 from './../images/captura.png'
 import Contact from '@/components/Contact/contact'
 import './globals.scss'
 
