@@ -14,6 +14,9 @@ export default function Results() {
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
+        <li>
+            <b>30k New Balance Bs. As., Arg.</b> - 14 general - 3ro categoría <b>- PB: 1h 50&apos;</b>
+          </li>
           <li>
             <b>Duatlon Sprint Rauch, Arg.</b> - 7mo general - 3ro categoría
           </li>

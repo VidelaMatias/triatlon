@@ -21,12 +21,12 @@ export default function Records() {
                     <tbody>
                         <tr>
                             <td>Paris, Francia</td>
-                            <td>02:47:53</td>
+                            <td>2:47:53</td>
                             <td>2023</td>
                         </tr>
                         <tr>
                             <td>Rosario, Arg.</td>
-                            <td>02:51:16</td>
+                            <td>2:51:16</td>
                             <td>2022</td>
                         </tr>
                         <tr>
@@ -36,8 +36,26 @@ export default function Records() {
                         </tr>
                         <tr>
                             <td>Mar del Plata, Arg.</td>
-                            <td>03:44:59</td>
+                            <td>3:44:59</td>
                             <td>2019</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 className="text-2xl  m-4">30k running</h2>
+                <table className="table-auto">
+                    <thead>
+                        <tr>
+                            <th>Lugar</th>
+                            <th>Tiempo</th>
+                            <th>Año</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Buenos Aires, Arg.</td>
+                            <td>1:50:16</td>
+                            <td>2023</td>
                         </tr>
                     </tbody>
                 </table>
@@ -53,8 +71,13 @@ export default function Records() {
                     </thead>
                     <tbody>
                         <tr>
+                            <td>Tandil, Arg.</td>
+                            <td>1:14:20</td>
+                            <td>2023</td>
+                        </tr>
+                        <tr>
                             <td>Buenos Aires, Arg.</td>
-                            <td>01:16:25</td>
+                            <td>1:16:25</td>
                             <td>2022</td>
                         </tr>
                     </tbody>
@@ -70,7 +93,7 @@ export default function Records() {
                         </tr>
                     </thead>
                     <tbody>
-                    <tr>
+                        <tr>
                             <td>Lahti, Finlandia</td>
                             <td></td>
                             <td>2023</td>
@@ -97,11 +120,11 @@ export default function Records() {
                         </tr>
                     </thead>
                     <tbody>
-                    <tr>
-                        <td>Emilia Romagna, Italia</td>
-                        <td></td>
-                        <td>2023</td>
-                    </tr>
+                        <tr>
+                            <td>Emilia Romagna, Italia</td>
+                            <td></td>
+                            <td>2023</td>
+                        </tr>
 
                     </tbody>
                 </table>

@@ -11,11 +11,6 @@ export default function Calendario() {
 
   const events = [
     {
-      start: moment('2023-07-02T06:57:45.121Z').toDate(),
-      end: moment('2023-07-02T22:57:45.121Z').toDate(),
-      title: "NB 30k Bs As"
-    },
-    {
       start: moment('2023-08-27T06:57:45.121Z').toDate(),
       end: moment('2023-08-27T22:57:45.121Z').toDate(),
       title: "WC IM 70.3 Finlandia"
