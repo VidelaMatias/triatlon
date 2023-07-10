@@ -21,6 +21,16 @@ export default function Calendario() {
       title: "Ironman Italia"
     },
     {
+      start: moment('2023-11-11T06:57:45.121Z').toDate(),
+      end: moment('2023-11-11T22:57:45.121Z').toDate(),
+      title: "Tandilia - Tandil"
+    },
+    {
+      start: moment('2023-11-26T06:57:45.121Z').toDate(),
+      end: moment('2023-11-26T22:57:45.121Z').toDate(),
+      title: "Gran Fondo 7 Lagos - SM de los Andes"
+    },
+    {
       start: moment('2024-01-07T06:57:45.121Z').toDate(),
       end: moment('2024-01-07:57:45.121Z').toDate(),
       title: "Ironman 70.3 Pucon, Chile"

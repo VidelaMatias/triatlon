@@ -24,7 +24,7 @@ export default function Results() {
           <li><b>Duatlón Rural Sprint Postas Rauch, Arg.</b> - 1ro general</li>
           <li><b>21k Cardos Tandil, Arg.</b> - 2do general</li>
           <li> <b>5k Roma, Francia</b>  1ro general</li>
-          <li><b>Maratón Paris, Francia</b> - top 600 - Tiempo 2h 47&apos;</li>
+          <li><b>Maratón Paris, Francia</b> - top 600 - <b>- PB: 2h 47&apos;</b></li>
           <li> <b>Triatlón Half de la costa Viedma, Arg.</b> - 20 general - 3ro categoría</li>
           <li> <b>Triatlón Short Tandil, Arg.</b> - 11 general - 1ro categoría</li>
           <li> <b>Half Ironman 70.3 Pucon, Chile</b> - 21 general - 4to categoría - <b>Clasificación al World Championship IM 70.3 Lahti, Finlandia</b></li>
