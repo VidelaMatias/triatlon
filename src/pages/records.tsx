@@ -95,7 +95,7 @@ export default function Records() {
                     <tbody>
                         <tr>
                             <td>Lahti, Finlandia</td>
-                            <td></td>
+                            <td>4:40:02</td>
                             <td>2023</td>
                         </tr>
                         <tr>
@@ -122,7 +122,7 @@ export default function Records() {
                     <tbody>
                         <tr>
                             <td>Emilia Romagna, Italia</td>
-                            <td></td>
+                            <td>9:08:13</td>
                             <td>2023</td>
                         </tr>
 
