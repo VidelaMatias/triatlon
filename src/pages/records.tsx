@@ -9,6 +9,25 @@ export default function Records() {
             <div className="p-5 lg:p-20">
                 <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Mejores tiempos</h1>
 
+                <h2 className="text-2xl  m-4">Ironman</h2>
+                <table className="table-auto">
+                    <thead>
+                        <tr>
+                            <th>Lugar</th>
+                            <th>Tiempo</th>
+                            <th>Año</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Emilia Romagna, Italia</td>
+                            <td>9:08:13</td>
+                            <td>2023</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+                
                 <h2 className="text-2xl  m-4">Maratón</h2>
                 <table className="table-auto">
                     <thead>
@@ -110,24 +129,7 @@ export default function Records() {
                         </tr>
                     </tbody>
                 </table>
-                <h2 className="text-2xl  m-4">Ironman</h2>
-                <table className="table-auto">
-                    <thead>
-                        <tr>
-                            <th>Lugar</th>
-                            <th>Tiempo</th>
-                            <th>Año</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Emilia Romagna, Italia</td>
-                            <td>9:08:13</td>
-                            <td>2023</td>
-                        </tr>
 
-                    </tbody>
-                </table>
             </div>
             <Footer />
         </>

@@ -5,6 +5,7 @@ import portada1 from './../images/portada1.png'
 import Link from 'next/link'
 import img1 from './../images/123.jpg';
 import img2 from './../images/paris.jpg';
+import portada from './../images/ironman-llegada.jpg'
 import Footer from '@/components/footer/footer'
 import img22 from './../images/portada.jpg'
 import Contact from '@/components/Contact/contact'
@@ -17,7 +18,7 @@ export default function Home() {
       <Header />
       <div>
         <div className="w-full mb-4">
-          <Image src={portada1} alt="swim" height={300} className="w-full" />
+          <Image src={portada1} alt="portada" height={300} className="w-full" />
         </div>
 
         <div className='flex flex-col lg:flex-row columns-2 items-center gap-10 justify-center'>

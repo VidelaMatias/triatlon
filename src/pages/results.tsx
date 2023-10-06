@@ -18,7 +18,7 @@ export default function Results() {
             <b>Ironman Emilia-Romagna, Italia</b> - 9no categoría - 35 general - 9h 08&apos;
           </li>
           <li>
-            <b>Half Ironman World Championship Lahti, Finlandia</b>
+            <b>Half Ironman World Championship Lahti, Finlandia</b> - 176 categoría - 1184 general - 4h 40&apos;
           </li>
           <li>
             <b>30k New Balance Bs. As., Arg.</b> - 14 general - 3ro categoría <b>- PB: 1h 50&apos;</b>
