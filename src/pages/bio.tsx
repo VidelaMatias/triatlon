@@ -55,11 +55,12 @@ const Biography = () => {
           Actualmente me enfoco en mejorar cada disciplina, especializandome en carreras de larga distancia como Half Ironman y Maratón, proponiendome nuevos desafios.
         </p>
         <p>
-          En el 2023 logré la clasificación al mundial de Half Ironman en Pucón,Chile ; lo que me permitió competir en Lahti, Finlandia con los mejores. 
+          En el 2023 logré la clasificación al mundial de Half Ironman en Pucón, Chile; lo que me permitió competir en Lahti, Finlandia con los mejores. 
         </p>
         <p>
           Mi más reciente logro fue participar en un full Ironman en Italia, Emilia Romagna donde logré 9hs 8 minutos.
         </p>
+        <p>Mis próximos objetivos son participar de carreras de trail running para probar cosas distintas y preparar el 2024 para competir en triatlones y Maraton de Chicago en Octubre 2024</p>
         <Image src={swim1} alt="image224" height={300} priority={false} className='block m-auto'></Image>
       </div>
       <div>

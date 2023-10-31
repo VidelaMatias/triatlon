@@ -14,7 +14,19 @@ export default function Results() {
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
-        <li>
+          <li>
+            <b>Gran fondo 7 lagos, San Martin de los Andes, Arg.</b>
+          </li>
+          <li>
+            <b>Tandilia, Tandil, Arg.</b>
+          </li>
+          <li>
+            <b>Cadral 5km, Azul, Arg.</b>
+          </li>
+          <li>
+            <b>Heroes Raid Series 20K, Tandil, Arg.</b> 1 general
+          </li>
+          <li>
             <b>Ironman Emilia-Romagna, Italia</b> - 9no categoría - 35 general - 9h 08&apos;
           </li>
           <li>
