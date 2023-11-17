@@ -18,10 +18,10 @@ export default function Results() {
             <b>Gran fondo 7 lagos, San Martin de los Andes, Arg.</b>
           </li>
           <li>
-            <b>Tandilia, Tandil, Arg.</b>
+            <b>Tandilia, Tandil, Arg.</b> 10 general - 37&apos; 38&apos;&apos;
           </li>
           <li>
-            <b>Cadral 5km, Azul, Arg.</b>
+            <b>Cadral 5km, Azul, Arg.</b> 1 general
           </li>
           <li>
             <b>Heroes Raid Series 20K, Tandil, Arg.</b> 1 general
