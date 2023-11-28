@@ -15,7 +15,7 @@ export default function Results() {
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
           <li>
-            <b>Gran fondo 7 lagos, San Martin de los Andes, Arg.</b>
+            <b>Gran fondo 7 lagos, San Martin de los Andes, Arg.</b> 18 general - 3 categoría - 3h 12&apos;
           </li>
           <li>
             <b>Tandilia, Tandil, Arg.</b> 10 general - 37&apos; 38&apos;&apos;
