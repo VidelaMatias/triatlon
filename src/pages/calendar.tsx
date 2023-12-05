@@ -11,14 +11,29 @@ export default function Calendario() {
 
   const events = [
     {
+      start: moment('2024-01-06T06:57:45.121Z').toDate(),
+      end: moment('2024-01-06T22:57:45.121Z').toDate(),
+      title: "Triatlon Short - Azul"
+    },
+    {
       start: moment('2024-01-11T06:57:45.121Z').toDate(),
       end: moment('2024-01-12T22:57:45.121Z').toDate(),
       title: "Cruce Tandilia - Tandil"
     },
     {
       start: moment('2024-02-17T06:57:45.121Z').toDate(),
-      end: moment('2024-02-17:57:45.121Z').toDate(),
-      title: "Epic Pagatonia 50k Villa La Angostura"
+      end: moment('2024-02-17T:57:45.121Z').toDate(),
+      title: "Epic Pagatonia 50k - Villa La Angostura"
+    },
+    {
+      start: moment('2024-04-07T06:57:45.121Z').toDate(),
+      end: moment('2024-04-07T:57:45.121Z').toDate(),
+      title: "Half Ironman San Juan, Argentina"
+    },
+    {
+      start: moment('2024-04-13T06:57:45.121Z').toDate(),
+      end: moment('2024-04-13T:57:45.121Z').toDate(),
+      title: "Maraton Chicago, USA"
     },
   ];
 
