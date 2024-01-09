@@ -12,6 +12,8 @@ export default function Results() {
       <div className="p-5 lg:p-20 results">
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
 
+        <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
+
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
           <li>

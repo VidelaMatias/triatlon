@@ -11,14 +11,14 @@ export default function Calendario() {
 
   const events = [
     {
-      start: moment('2024-01-06T06:57:45.121Z').toDate(),
-      end: moment('2024-01-06T22:57:45.121Z').toDate(),
-      title: "Triatlon Short - Azul"
-    },
-    {
       start: moment('2024-01-11T06:57:45.121Z').toDate(),
       end: moment('2024-01-12T22:57:45.121Z').toDate(),
       title: "Cruce Tandilia - Tandil"
+    },
+    {
+      start: moment('2024-01-21T06:57:45.121Z').toDate(),
+      end: moment('2024-01-21T22:57:45.121Z').toDate(),
+      title: "Duatlon Cross - Chavez"
     },
     {
       start: moment('2024-02-17T06:57:45.121Z').toDate(),
