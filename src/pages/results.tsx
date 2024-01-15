@@ -13,7 +13,11 @@ export default function Results() {
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
-
+          <ul>
+            <li>
+              <b>Cruce Tandilia 28km (900+ desnivel) - Tandil</b> - 2do general - 1ro categoría 28/34
+            </li>
+          </ul>
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
           <li>
