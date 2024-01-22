@@ -14,6 +14,9 @@ export default function Results() {
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
           <ul>
+          <li>
+              <b>Duatlon cross del pueblo 4k-30k-4k - Gonzalez Chavez</b> - 1ro general
+            </li>
             <li>
               <b>Cruce Tandilia 28km (900+ desnivel) - Tandil</b> - 2do general - 1ro categoría 28/34
             </li>

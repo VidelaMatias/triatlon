@@ -10,11 +10,7 @@ const localizer = momentLocalizer(moment)
 export default function Calendario() {
 
   const events = [
-    {
-      start: moment('2024-01-21T06:57:45.121Z').toDate(),
-      end: moment('2024-01-21T22:57:45.121Z').toDate(),
-      title: "Duatlon Cross - Chavez"
-    },
+
     {
       start: moment('2024-02-17T06:57:45.121Z').toDate(),
       end: moment('2024-02-17T:57:45.121Z').toDate(),
@@ -24,6 +20,11 @@ export default function Calendario() {
       start: moment('2024-04-07T06:57:45.121Z').toDate(),
       end: moment('2024-04-07T:57:45.121Z').toDate(),
       title: "Half Ironman San Juan, Argentina"
+    },
+    {
+      start: moment('2024-21-04T06:57:45.121Z').toDate(),
+      end: moment('2024-21-04T:57:45.121Z').toDate(),
+      title: "Maraton del fin del mundo, Usuahia, Argentina"
     },
     {
       start: moment('2024-04-13T06:57:45.121Z').toDate(),
