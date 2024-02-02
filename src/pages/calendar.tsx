@@ -22,9 +22,9 @@ export default function Calendario() {
       title: "Half Ironman San Juan, Argentina"
     },
     {
-      start: moment('2024-21-04T06:57:45.121Z').toDate(),
-      end: moment('2024-21-04T:57:45.121Z').toDate(),
-      title: "Maraton del fin del mundo, Usuahia, Argentina"
+      start: moment('2024-05-19T06:57:45.121Z').toDate(),
+      end: moment('2024-05-19T06:57:45.121Z').toDate(),
+      title: "Maraton Lima, Peru"
     },
     {
       start: moment('2024-04-13T06:57:45.121Z').toDate(),
