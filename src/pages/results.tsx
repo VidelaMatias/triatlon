@@ -13,14 +13,17 @@ export default function Results() {
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
-          <ul>
+        <ul>
+        <li>
+            <b>Epic Patagonia 2024. 50km . 2800 D+ - Villa la Angostura, Arg.</b> - 2do general. 1ro categoría 18-29
+          </li>
           <li>
-              <b>Duatlon cross del pueblo 4k-30k-4k - Gonzalez Chavez</b> - 1ro general
-            </li>
-            <li>
-              <b>Cruce Tandilia 28km (900+ desnivel) - Tandil</b> - 2do general - 1ro categoría 28/34
-            </li>
-          </ul>
+            <b>Duatlon cross del pueblo 4k-30k-4k - Gonzalez Chavez</b> - 1ro general
+          </li>
+          <li>
+            <b>Cruce Tandilia 28km (900 D+) - Tandil</b> - 2do general - 1ro categoría 28/34
+          </li>
+        </ul>
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2023</h3>
         <ul>
           <li>
