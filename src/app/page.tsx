@@ -27,24 +27,21 @@ export default function Home() {
             description={'Oriundo de Azul, Bs. As, Argentina. Triatleta amateur, maratonista, ciclista, runner.\n Disfruto del deporte como estilo de vida.'}
             image={img1}
             btnLabel={'Ir a biografía completa'}
-            btnLink={'/bio'}>
-          </Card>
+            btnLink={'/bio'}/>
 
           <Card
             title={'Resultados'}
             description={'Mira mis resultados obtenidos en competiciones de triatlón y running a nivel regional e internacional.'}
             image={img2}
             btnLabel={'Ir a Resultados'}
-            btnLink={'/result'}>
-          </Card>
+            btnLink={'/result'}/>
 
           <Card
             title={'Calendario'}
             description={'Podés encontrar el calendario con mis competencias futuras.'}
             image={img3}
             btnLabel={'Ir a Calendario'}
-            btnLink={'/calendar'}>
-          </Card>
+            btnLink={'/calendar'}/>
         </div>
 
       </div>
