@@ -1,9 +1,9 @@
 import Header from '@/components/header/header'
 import Image from 'next/image'
-import img3 from './../images/img3.jpg'
-import img4 from './../images/run2.jpg'
-import run1 from './../images/run1.jpg'
-import swim1 from './../images/swim1.jpg'
+import img1 from '@/images/foto1.jpg'
+import img2 from '@/images/foto10.jpeg'
+import img3 from '@/images/foto12.jpg'
+import img4 from '@/images/foto23.jpg'
 import Footer from '@/components/footer/footer'
 import '../app/globals.scss'
 import Link from 'next/link'
@@ -18,13 +18,13 @@ const Biography = () => {
           Soy de Azul, Buenos Aires, Argentina. Actualmente viviendo en Tandil, Buenos Aires.
         </p>
         <p>
-          Tengo 28 años. Desde chico me gustó hacer deporte como hobby. He practicado tenis, padel, futbol, basquet, hockey, running, natación, entre otros.
+          Tengo 29 años. Desde chico me gustó hacer deporte como hobby. He practicado tenis, padel, futbol, basquet, hockey, running, natación, entre otros.
         </p>
         <p>
           Siempre me gustó ver competiciones de triatlón y deseaba algun día poder participar de uno.
           Desde afuera se veía cosa seria, compleja, algo de mucha dedicación, que requería mucho equipamiento, horas de entrenamientoy y físicamente imposible. Lo cual todo es más que verdad, incluso más.
         </p>
-        <Image src={img4} alt="image22" height={300} priority={false} className='block m-auto'></Image>
+        <Image src={img1} alt="image22" height={300} priority={false} className='block m-auto'></Image>
         <p>
           En 2018, comencé a entrenar running con un grupo de entrenamiento en Tandil. De a poco, me incorporé a las salidas en bicicleta, tanto que a los meses terminé corriendo un duatlón olímpico en mountain bike en Rauch.
           Desde esa competencia, todo cambió. Fue un antes y un después. Sabía que ese era el camino que quería para los próximos años. Retomé clases de natación, intensifiqué los entrenamientos de running, ciclismo y gimnasio para poder hacer mi primer triatlón short en la temporada de verano 2018/2019.
@@ -46,7 +46,7 @@ const Biography = () => {
           Meses después, tocaba el half en Mar del Plata. Día duro, viento, mar picado pero no hacia frío. Una parte de running que se sufrió mucho pero al final, hubo recompensa y los resultados empezaban a llegar.
           Luego de esa carrera, supe que me gustaba más competir y entrenar en larga distancia que para distancia sprint.
         </p>
-        <Image src={run1} alt="image2" height={300} priority={false} className='block m-auto'></Image>
+        <Image src={img2} alt="image2" height={300} priority={false} className='block m-auto'></Image>
         <p>
           Contando con algunas experiencias de competiciones, me motivé y comencé a participar de carreras en la zona tanto de running, duatlones y triatlones. Sin importar el resultado final, solo con poder competir sanamente y seguir sumando experiencias es suficiente para mi.
         </p>
@@ -60,8 +60,8 @@ const Biography = () => {
         <p>
           Mi más reciente logro y más importante a nivel deportivo fue participar en un full Ironman en Italia, Emilia Romagna donde logré 9hs 8 minutos.
         </p>
-        <p>Mis próximos objetivos son participar de carreras de trail running para probar cosas distintas y preparar el 2024 para competir en triatlones y Maraton de Chicago en Octubre 2024</p>
-        <Image src={swim1} alt="image224" height={300} priority={false} className='block m-auto'></Image>
+        <p>Mis próximo <a href="/calendar">objetivo</a> es prepararme para bajar mi personal best en maratón y llegar de la mejor forma al mundial en Nueva Zelanda en Diciembre 2024.</p>
+        <Image src={img4} alt="image224" height={300} priority={false} className='block m-auto'></Image>
       </div>
       <div>
          <p className="text-black text-base m-2">¡Podés encontrar algunos de mis resultados aquí!</p>

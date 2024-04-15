@@ -113,6 +113,11 @@ export default function Records() {
                     </thead>
                     <tbody>
                         <tr>
+                            <td>San Juan, Argentina</td>
+                            <td>4:23:02</td>
+                            <td>2024</td>
+                        </tr>
+                        <tr>
                             <td>Lahti, Finlandia</td>
                             <td>4:40:02</td>
                             <td>2023</td>

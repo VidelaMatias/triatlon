@@ -11,9 +11,9 @@ export default function Calendario() {
 
   const events = [
     {
-      start: moment('2024-04-07T06:57:45.121Z').toDate(),
-      end: moment('2024-04-07T:57:45.121Z').toDate(),
-      title: "Half Ironman San Juan, Argentina"
+      start: moment('2024-05-05T06:57:45.121Z').toDate(),
+      end: moment('2024-05-05T06:57:45.121Z').toDate(),
+      title: "Tandil Adventure 21k"
     },
     {
       start: moment('2024-05-19T06:57:45.121Z').toDate(),
@@ -21,9 +21,14 @@ export default function Calendario() {
       title: "Maraton Lima, Peru"
     },
     {
-      start: moment('2024-04-13T06:57:45.121Z').toDate(),
-      end: moment('2024-04-13T:57:45.121Z').toDate(),
-      title: "Maraton Chicago, USA"
+      start: moment('2024-10-13T06:57:45.121Z').toDate(),
+      end: moment('2024-10-13T:57:45.121Z').toDate(),
+      title: "Maraton Major Chicago, USA"
+    },
+    {
+      start: moment('2024-12-15T06:57:45.121Z').toDate(),
+      end: moment('2024-12-15T:57:45.121Z').toDate(),
+      title: "Half Ironman World Championship, Nueva Zelanda"
     },
   ];
 

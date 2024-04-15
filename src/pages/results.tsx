@@ -1,9 +1,9 @@
 import Footer from "@/components/footer/footer";
 import Header from "@/components/header/header";
 import '../app/globals.scss'
-import img1 from './../images/img4.jpg'
-import img2 from './../images/running.jpg'
-import img3 from './../images/wc1.jpg'
+import img1 from '@/images/foto12.jpg'
+import img2 from '@/images/foto16.jpg'
+import img3 from '@/images/foto19.jpg'
 import Image from "next/image";
 export default function Results() {
   return (
@@ -15,6 +15,9 @@ export default function Results() {
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
         <ul>
         <li>
+            <b>Half Ironman 70.3 San Juan, Argentina.</b> - 28 general. 2do Categoría 30-34. Clasificación a Mundial Taupo 2024
+          </li>
+          <li>
             <b>Epic Patagonia 2024. 50km . 2800 D+ - Villa la Angostura, Arg.</b> - 2do general. 1ro categoría 18-29
           </li>
           <li>
