@@ -34,7 +34,7 @@ export default function Home() {
             description={'Mira mis resultados obtenidos en competiciones de triatlón y running a nivel regional e internacional.'}
             image={img2}
             btnLabel={'Ir a Resultados'}
-            btnLink={'/result'}/>
+            btnLink={'/results'}/>
 
           <Card
             title={'Calendario'}
