@@ -1,19 +1,16 @@
-import Header from '@/components/header/header'
 import Image from 'next/image'
 import portada1 from './../images/portada1.png'
-import './globals.scss'
+import './../public/globals.scss'
 import Card from '@/components/Card/card'
 import img1 from '@/images/foto24.jpg'
 import img2 from '@/images/foto17.jpg'
 import img3 from '@/images/foto14.jpg'
 import Contact from '@/components/Contact/contact'
-import Footer from '@/components/footer/footer'
 
 export default function Home() {
 
   return (
     <>
-      <Header />
       <div>
         <div className="w-full mb-4">
           <Image src={portada1} alt="portada" height={300} className="w-full" />
@@ -50,7 +47,6 @@ export default function Home() {
         <Contact />
       </div>
 
-      <Footer />
     </>
 
   )

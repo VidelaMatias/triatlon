@@ -1,17 +1,13 @@
-import Header from '@/components/header/header'
 import Image from 'next/image'
 import img1 from '@/images/foto1.jpg'
 import img2 from '@/images/foto10.jpeg'
 import img3 from '@/images/foto12.jpg'
 import img4 from '@/images/foto23.jpg'
-import Footer from '@/components/footer/footer'
-import '../app/globals.scss'
 import Link from 'next/link'
 
 const Biography = () => {
   return (
     <>
-      <Header />
       <div className="p-5 lg:p-20 biography text-black">
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Biografía</h1>
         <p>
@@ -55,7 +51,7 @@ const Biography = () => {
           Actualmente me enfoco en mejorar cada disciplina, especializandome en carreras de larga distancia como Half Ironman y Maratón, proponiendome nuevos desafios.
         </p>
         <p>
-          En Enero de 2023 logré la clasificación al mundial de Half Ironman en Pucón, Chile; lo que me permitió competir en Lahti, Finlandia con los mejores triatletas del mundo. 
+          En Enero de 2023 logré la clasificación al mundial de Half Ironman en Pucón, Chile; lo que me permitió competir en Lahti, Finlandia con los mejores triatletas del mundo.
         </p>
         <p>
           Mi más reciente logro y más importante a nivel deportivo fue participar en un full Ironman en Italia, Emilia Romagna donde logré 9hs 8 minutos.
@@ -64,14 +60,11 @@ const Biography = () => {
         <Image src={img4} alt="image224" height={300} priority={false} className='block m-auto'></Image>
       </div>
       <div>
-         <p className="text-black text-base m-2">¡Podés encontrar algunos de mis resultados aquí!</p>
+        <p className="text-black text-base m-2">¡Podés encontrar algunos de mis resultados aquí!</p>
         <Link href="/results" aria-label="results" className='layout-background rounded-lg p-3 block text-center xl:inline text-white ml-2'>Ir a Resultados</Link>
 
-        </div>
-     
-      <Footer />
+      </div>
     </>
-
   )
 }
 export default Biography;

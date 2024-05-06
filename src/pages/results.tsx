@@ -1,24 +1,23 @@
-import Footer from "@/components/footer/footer";
-import Header from "@/components/header/header";
-import '../app/globals.scss'
 import img1 from '@/images/foto12.jpg'
 import img2 from '@/images/foto16.jpg'
 import img3 from '@/images/foto19.jpg'
 import Image from "next/image";
 export default function Results() {
   return (
-    <>
-      <Header />
+
       <div className="p-5 lg:p-20 results">
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
         <ul>
         <li>
+            <b>Tandil Adventure. 20k. 600D+. Tandil, Argentina.</b> - 1ro general - 1ro categoria 
+          </li>
+        <li>
             <b>Half Ironman 70.3 San Juan, Argentina.</b> - 28 general. 2do Categoría 30-34. Clasificación a Mundial Taupo 2024
           </li>
           <li>
-            <b>Epic Patagonia 2024. 50km . 2800 D+ - Villa la Angostura, Arg.</b> - 2do general. 1ro categoría 18-29
+            <b>Epic Patagonia 2024. 50km. 2800 D+ - Villa la Angostura, Arg.</b> - 2do general. 1ro categoría 18-29
           </li>
           <li>
             <b>Duatlon cross del pueblo 4k-30k-4k - Gonzalez Chavez</b> - 1ro general
@@ -152,7 +151,5 @@ export default function Results() {
           <Image src={img3} alt="img3" width={300}></Image>
         </div>
       </div>
-      <Footer />
-    </>
   )
 }
