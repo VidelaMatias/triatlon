@@ -1,7 +1,12 @@
+import { ReactNode } from "react";
 import Footer from "../footer/footer";
 import Header from "../header/header"
 
-export default function Layout({ children }) {
+interface LayoutProps {
+  children: ReactNode;
+}
+
+const Layout: React.FC<LayoutProps> = ({ children }) => {
     return (
       <div>
         <Header/>
@@ -10,4 +15,4 @@ export default function Layout({ children }) {
       </div>
     );
   }
-  
+  export default Layout;
