@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import portada1 from './../images/portada1.png'
-import './../public/globals.scss'
 import Card from '@/components/Card/card'
 import img1 from '@/images/foto24.jpg'
 import img2 from '@/images/foto17.jpg'
