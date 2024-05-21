@@ -5,6 +5,7 @@ import img1 from '@/images/foto24.jpg'
 import img2 from '@/images/foto17.jpg'
 import img3 from '@/images/foto14.jpg'
 import Contact from '@/components/Contact/contact'
+import Carousel from '@/components/Carousel/carousel'
 
 export default function Home() {
 
@@ -14,7 +15,6 @@ export default function Home() {
         <div className="w-full mb-4">
           <Image src={portada1} alt="portada" height={300} className="w-full" />
         </div>
-
 
         <div className='flex flex-col lg:flex-row columns-3 justify-between p-4 items-center gap-10'>
 

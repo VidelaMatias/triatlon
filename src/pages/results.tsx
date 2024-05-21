@@ -10,10 +10,13 @@ export default function Results() {
 
         <h3 className="text-2xl mb-2 text-slate-600 font-bold">2024</h3>
         <ul>
-        <li>
-            <b>Tandil Adventure. 20k. 600D+. Tandil, Argentina.</b> - 1ro general - 1ro categoria 
-          </li>
-        <li>
+          <li>
+              <b>Maratón Lima, Peru.</b> -<b>- PB: 2h 41&apos; 38&apos;&apos;</b> Gral 38/2894 - Cat M18-34 14/689
+            </li>
+          <li>
+              <b>Tandil Adventure. 20k. 600D+. Tandil, Argentina.</b> - 1ro general - 1ro categoria 
+            </li>
+          <li>
             <b>Half Ironman 70.3 San Juan, Argentina.</b> - 28 general. 2do Categoría 30-34. Clasificación a Mundial Taupo 2024
           </li>
           <li>
@@ -56,7 +59,7 @@ export default function Results() {
           <li><b>Duatlón Rural Sprint Postas Rauch, Arg.</b> - 1ro general</li>
           <li><b>21k Cardos Tandil, Arg.</b> - 2do general</li>
           <li> <b>5k Roma, Francia</b>  1ro general</li>
-          <li><b>Maratón Paris, Francia</b> - top 600 - <b>- PB: 2h 47&apos;</b></li>
+          <li><b>Maratón Paris, Francia</b> - top 600 - </li>
           <li> <b>Triatlón Half de la costa Viedma, Arg.</b> - 20 general - 3ro categoría</li>
           <li> <b>Triatlón Short Tandil, Arg.</b> - 11 general - 1ro categoría</li>
           <li> <b>Half Ironman 70.3 Pucon, Chile</b> - 21 general - 4to categoría - <b>Clasificación al World Championship IM 70.3 Lahti, Finlandia</b></li>

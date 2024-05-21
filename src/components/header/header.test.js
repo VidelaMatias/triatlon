@@ -1,24 +1,42 @@
-import React from 'react'
 import '@testing-library/jest-dom/extend-expect';
-import { fireEvent, render } from '@testing-library/react'
-import Header from './header'
+import { fireEvent, render, screen } from '@testing-library/react';
+import '@testing-library/jest-dom';
 
-describe('render menu items', () => {
-    it('renders items', () => {
-        const component = render(<Header/>);
-        expect(component.container).toHaveTextContent('Biografía')
-        expect(component.container).toHaveTextContent('Calendario')
-        expect(component.container).toHaveTextContent('Resultados')
-        expect(component.container).toHaveTextContent('Mejores Tiempos')
-    })
-})
 
-test('click on toggle', () => {
+import Header from './header';
 
-    const mockHandler = jest.fn();
+describe('Header Component', () => {
+    test('renders correctly', () => {
+        render(<Header />);
+        expect(screen.getByTestId('biography-link')).toBeInTheDocument();
+        expect(screen.getByTestId('results-link')).toBeInTheDocument();
+        expect(screen.getByTestId('calendar-link')).toBeInTheDocument();
+        expect(screen.getByTestId('records-link')).toBeInTheDocument();
+        expect(screen.getByTestId('biography-link-mobile')).toBeInTheDocument();
+        expect(screen.getByTestId('results-link-mobile')).toBeInTheDocument();
+        expect(screen.getByTestId('calendar-link-mobile')).toBeInTheDocument();
+        expect(screen.getByTestId('records-link-mobile')).toBeInTheDocument();
+    });
 
-    const component = render(<Header/>);
-    const button = component.getAllByText('menu-btn');
-    fireEvent.click(button);
-    console.log(button)
-    })
+    test('Render button and test if burger button exists', () => {
+        const { getByTestId } = render(<Header />);
+        const button = getByTestId('menu-btn');
+        expect(button).toBeInTheDocument();
+    });
+
+    test('toggles menu visibility on button click', () => {
+        render(<Header />);
+        const button = screen.getByTestId('menu-btn');
+        const menu = document.querySelector('.mobile-menu');
+
+        expect(menu).toHaveClass('hidden');
+
+        fireEvent.click(button);
+        expect(menu).not.toHaveClass('hidden');
+
+        fireEvent.click(button);
+        expect(menu).toHaveClass('hidden');
+    });
+
+
+});

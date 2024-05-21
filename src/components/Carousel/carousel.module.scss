@@ -1,0 +1,14 @@
+.divz {
+   position: relative!important;
+   height: 500px!important;
+
+   @media screen and (max-width:767px) {
+        height: 300px!important;
+   }
+   .divz-item {
+        img {
+            background-color: transparent!important;
+        }
+
+   }
+}

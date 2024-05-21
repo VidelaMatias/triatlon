@@ -1,6 +1,10 @@
 'use client';
 
+import Image from 'next/image';
+import logo from '@/images/logo.jpg';
+import logoName from '@/images/logoName.png'
 import Link from 'next/link'
+
 const Header = () => {
 
   const toggle = () => {
@@ -9,39 +13,48 @@ const Header = () => {
   }
 
   return (
-    <nav className="flex items-center justify-between flex-wrap layout-background p-3 h-16 lg:h-20">
+    <header className=''>
+      <Link href={'/home'} className='bg-[#a9a9a9] block'>
+        <Image src={logoName} className='m-auto' alt={'Logo Nombre'} width={200} />
+      </Link>
+      <nav className="flex items-center justify-between flex-wrap bg-[#a9a9a9] p-2 lg:h-16 h-12">
 
-      <div className="block lg:hidden">
-        <button onClick={toggle} className="flex items-center px-3 py-2 border rounded text-teal-200 border-teal-400 hover:text-white hover:border-white">
-          <svg className="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" /></svg>
-        </button>
-      </div>
 
-      <div className="hidden mobile-menu layout-background text-white text-center w-36 left-0 absolute top-16 rounded-br-md">
-        <ul>
-          <li><Link href="/bio" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Biografía</Link></li>
-          <li><Link href="/results" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Resultados</Link></li>
-          <li><Link href="/calendar" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Calendario</Link></li>
-          <li><Link href="/records" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Tiempos</Link></li>
-        </ul>
-      </div>
-      <div className="w-full hidden justify-end flex-grow lg:flex lg:items-center lg:w-auto">
-        <div className="text-md">
-          <Link href="/bio" className="block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4">
-            Biografía
-          </Link>
-          <Link href="/results" className="block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4">
-            Resultados
-          </Link>
-          <Link href="/calendar" className="block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4">
-            Calendario
-          </Link>
-          <Link href="/records" className="block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white">
-            Mejores Tiempos
-          </Link>
+        <div className="block lg:hidden">
+          <button data-testid="menu-btn" onClick={toggle} className="flex items-center px-3 py-2 border rounded text-black border-black hover:text-white hover:border-white">
+            <svg className="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" /></svg>
+          </button>
         </div>
-      </div>
-    </nav>
+
+
+        <div id="mobile-menu" className="hidden mobile-menu bg-[#a9a9a9] text-black text-center w-36 left-0 absolute top-36 rounded-br-md">
+          <ul>
+            <li><Link href="/bio" data-testid="biography-link-mobile" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Biografía</Link></li>
+            <li><Link href="/results" data-testid="results-link-mobile" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Resultados</Link></li>
+            <li><Link href="/calendar" data-testid="calendar-link-mobile" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Calendario</Link></li>
+            <li><Link href="/records" data-testid="records-link-mobile" className="block text-sm px-2 py-4 hover:bg-slate-500 transition duration-300">Tiempos</Link></li>
+          </ul>
+        </div>
+
+        <div id="desktop-menu" className="w-full hidden justify-center flex-grow lg:flex lg:items-center lg:w-auto">
+          <div className="text-md">
+            <Link href="/bio" data-testid="biography-link" className="block mt-4 lg:inline-block lg:mt-0 text-black hover:opacity-60 mr-4">
+              Biografía
+            </Link>
+            <Link href="/results" data-testid="results-link" className="block mt-4 lg:inline-block lg:mt-0 text-black hover:opacity-60 mr-4">
+              Resultados
+            </Link>
+            <Link href="/calendar" data-testid="calendar-link" className="block mt-4 lg:inline-block lg:mt-0 text-black hover:opacity-60 mr-4">
+              Calendario
+            </Link>
+            <Link href="/records" data-testid="records-link" className="block mt-4 lg:inline-block lg:mt-0 text-black hover:opacity-60">
+              Mejores Tiempos
+            </Link>
+          </div>
+        </div>
+      </nav>
+    </header>
+
   )
 }
 export default Header;

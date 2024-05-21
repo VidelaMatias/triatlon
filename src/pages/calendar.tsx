@@ -9,9 +9,9 @@ export default function Calendario() {
   const events = [
 
     {
-      start: moment('2024-05-19T06:57:45.121Z').toDate(),
-      end: moment('2024-05-19T06:57:45.121Z').toDate(),
-      title: "Maraton Lima, Peru"
+      start: moment('2024-06-30T06:57:45.121Z').toDate(),
+      end: moment('2024-06-30T06:57:45.121Z').toDate(),
+      title: "Duatlon de la Ciudad, Bs As"
     },
     {
       start: moment('2024-08-25T06:57:45.121Z').toDate(),
@@ -32,12 +32,7 @@ export default function Calendario() {
       start: moment('2024-10-26T06:57:45.121Z').toDate(),
       end: moment('2024-10-26T06:57:45.121Z').toDate(),
       title: "Heroes Raid Series Tandil"
-    },
-    {
-      start: moment('2024-12-15T06:57:45.121Z').toDate(),
-      end: moment('2024-12-15T:57:45.121Z').toDate(),
-      title: "Half Ironman World Championship, Nueva Zelanda"
-    },
+    }
   ];
 
   return (

@@ -7,6 +7,11 @@ body {
   font-family: 'Nunito', sans-serif;
   line-height: 1.6;
   @apply h-full font-normal text-lg m-0 p-0 text-black;
+
+}
+
+body {
+  overflow: auto!important;
 }
 
 div#__next {
@@ -52,4 +57,12 @@ table {
     border: 2px solid grey;
     padding: 6px;
   }
+}
+
+
+.divz-item {
+  img {
+      background-color: transparent!important;
+  }
+
 }
