@@ -8,7 +8,7 @@ import Link from 'next/link'
 const Biography = () => {
   return (
     <>
-      <div className="p-5 lg:p-20 biography text-black">
+      <div className="p-5 lg:p-20 biography">
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Biografía</h1>
         <p>
           Soy de Azul, Buenos Aires, Argentina. Actualmente viviendo en Tandil, Buenos Aires.
@@ -56,12 +56,12 @@ const Biography = () => {
         <p>
           Mi más reciente logro y más importante a nivel deportivo fue participar en un full Ironman en Italia, Emilia Romagna donde logré 9hs 8 minutos.
         </p>
-        <p>Mis próximo <Link href="/calendar">objetivo</Link> es prepararme para bajar mi personal best en maratón y llegar de la mejor forma al mundial en Nueva Zelanda en Diciembre 2024.</p>
+        <p>Mis próximo <Link href="/ca  lendar">objetivo</Link> es prepararme para bajar mi personal best en el maratón de Chicago y llegar de la mejor forma a la temporada de triatlón 2024/2025.</p>
         <Image src={img4} alt="image224" height={300} priority={false} className='block m-auto'></Image>
       </div>
-      <div>
-        <p className="text-black text-base m-2">¡Podés encontrar algunos de mis resultados aquí!</p>
-        <Link href="/results" aria-label="results" className='layout-background rounded-lg p-3 block text-center xl:inline text-white ml-2'>Ir a Resultados</Link>
+      <div className='text-center mb-5'>
+        <p className="text-base m-4">¡Podés encontrar todos mis resultados aquí!</p>
+        <Link href="/results" aria-label="results" className='bg-textSecondary rounded-lg p-3 block text-center xl:inline font-semibold ml-2'>Ir a Resultados</Link>
 
       </div>
     </>

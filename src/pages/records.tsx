@@ -5,7 +5,7 @@ export default function Records() {
         <div className="p-5 lg:p-20">
             <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Mejores tiempos</h1>
 
-            <h2 className="text-2xl  m-4">Ironman</h2>
+            <h2 className="text-2xl text-textSecondary m-4">Ironman</h2>
             <table className="table-auto">
                 <thead>
                     <tr>
@@ -24,7 +24,7 @@ export default function Records() {
                 </tbody>
             </table>
 
-            <h2 className="text-2xl  m-4">Maratón</h2>
+            <h2 className="text-2xl text-textSecondary m-4">Maratón</h2>
             <table className="table-auto">
                 <thead>
                     <tr>
@@ -62,7 +62,7 @@ export default function Records() {
                 </tbody>
             </table>
 
-            <h2 className="text-2xl  m-4">30k running</h2>
+            <h2 className="text-2xl text-textSecondary m-4">30k running</h2>
             <table className="table-auto">
                 <thead>
                     <tr>
@@ -80,7 +80,7 @@ export default function Records() {
                 </tbody>
             </table>
 
-            <h2 className="text-2xl  m-4">Medio Maratón</h2>
+            <h2 className="text-2xl text-textSecondary m-4">Medio Maratón</h2>
             <table className="table-auto">
                 <thead>
                     <tr>
@@ -103,7 +103,7 @@ export default function Records() {
                 </tbody>
             </table>
 
-            <h2 className="text-2xl m-4">Half Ironman 70.3</h2>
+            <h2 className="text-2xl text-textSecondary m-4">Half Ironman 70.3</h2>
             <table className="table-auto">
                 <thead>
                     <tr>

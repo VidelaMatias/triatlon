@@ -2,11 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --background-primary: #0e0e0e;
+  --background-secondary: #222222;
+  --text-primary: #fff;
+  --text-secondary:#fe5000;
+}
+
 html,
 body {
   font-family: 'Nunito', sans-serif;
   line-height: 1.6;
-  @apply h-full font-normal text-lg m-0 p-0 text-black;
+  @apply h-full font-normal text-lg m-0 p-0 text-textPrimary bg-bgprimary;
 
 }
 
@@ -38,7 +45,7 @@ div#__next {
 }
 
 .biography p {
-  @apply text-base text-slate-500 m-4;
+  @apply text-base m-4;
 }
 .results {
   ul {

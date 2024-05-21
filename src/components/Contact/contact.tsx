@@ -8,11 +8,11 @@ export default function Contact() {
       <h1 className="text-2xl mb-6 text-center">Contacto</h1>
       <h3 className="mb-3 text-lg">Si te interesa contactarme, aquí estan mis datos</h3>
       <ul>
-        <li className="flex gap-3 mb-2 text-md text-gray-500">Gmail: matividela.exa@gmail.com</li>
-        <li className="flex gap-3 mb-2 text-md text-gray-500">Celuar: +549(2281)314958</li>
-        <li className="flex gap-3 mb-2 text-md text-gray-500"><span>Instagram: </span><Link href="https://www.instagram.com/mati_videla">Matias Videla</Link></li>
+        <li className="flex gap-3 mb-2 text-md ">Gmail: matividela.exa@gmail.com</li>
+        <li className="flex gap-3 mb-2 text-md ">Celuar: +549(2281)314958</li>
+        <li className="flex gap-3 mb-2 text-md "><span>Instagram: </span><Link href="https://www.instagram.com/mati_videla">Matias Videla</Link></li>
       </ul>
-      <span className="text-sm text-gray-500">Tandil / Buenos Aires / Argentina</span>
+      <span className="text-sm ">Azul / Buenos Aires / Argentina</span>
 
     </div>
   );
