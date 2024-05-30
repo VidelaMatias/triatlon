@@ -17,9 +17,7 @@ const Card: FC<Props> = ({ title, description, image, btnLabel, btnLink }) => {
             <h1 className="text-2xl mb-2">{title}</h1>
             <Image width={350} className="h-[460px]" height={290} src={image} alt={title} priority={false} />
             <p className="text-md my-2 text-center">{description}</p>
-            <button name={btnLabel} type="button" className='bg-textSecondary rounded-lg p-3  hover:opacity-70 font-semibold'>
-                <Link href={btnLink} aria-label={btnLabel}>{btnLabel}</Link>
-            </button>
+            <Link id={btnLabel} href={btnLink} aria-label={btnLabel} className='bg-textSecondary rounded-lg p-3 hover:opacity-70 font-semibold'>{btnLabel}</Link>
         </div>
     )
 }

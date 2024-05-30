@@ -9,19 +9,19 @@ export default function Calendario() {
   const events = [
 
     {
+      start: moment('2024-06-09T06:57:45.121Z').toDate(),
+      end: moment('2024-06-09T06:57:45.121Z').toDate(),
+      title: "Duatlon, Rauch"
+    },
+    {
       start: moment('2024-06-30T06:57:45.121Z').toDate(),
       end: moment('2024-06-30T06:57:45.121Z').toDate(),
-      title: "Duatlon de la Ciudad, Bs As"
+      title: "Vuelta a los Bosques, MTB Tandil"
     },
     {
-      start: moment('2024-08-25T06:57:45.121Z').toDate(),
-      end: moment('2024-08-25T06:57:45.121Z').toDate(),
-      title: "21k Buenos Aires"
-    },
-    {
-      start: moment('2024-09-28T06:57:45.121Z').toDate(),
-      end: moment('2024-09-28T06:57:45.121Z').toDate(),
-      title: "Hombre de Piedra, Tandil"
+      start: moment('2024-10-06T06:57:45.121Z').toDate(),
+      end: moment('2024-10-06T06:57:45.121Z').toDate(),
+      title: "HI Race, Olavarria"
     },
     {
       start: moment('2024-10-13T06:57:45.121Z').toDate(),
@@ -31,7 +31,7 @@ export default function Calendario() {
     {
       start: moment('2024-10-26T06:57:45.121Z').toDate(),
       end: moment('2024-10-26T06:57:45.121Z').toDate(),
-      title: "Heroes Raid Series Tandil"
+      title: "Heroes Raid Series, Tandil"
     }
   ];
 
