@@ -1,36 +1,31 @@
-import { Calendar, momentLocalizer } from 'react-big-calendar'
-import moment from 'moment'
-import "react-big-calendar/lib/css/react-big-calendar.css";
-
-const localizer = momentLocalizer(moment)
+import { format } from "@formkit/tempo";
 
 export default function Calendario() {
 
   const events = [
 
     {
-      start: moment('2024-06-09T06:57:45.121Z').toDate(),
-      end: moment('2024-06-09T06:57:45.121Z').toDate(),
+      start: '2024-06-09',
       title: "Duatlon, Rauch"
     },
     {
-      start: moment('2024-06-30T06:57:45.121Z').toDate(),
-      end: moment('2024-06-30T06:57:45.121Z').toDate(),
+      start: '2024-06-30',
       title: "Vuelta a los Bosques, MTB Tandil"
     },
     {
-      start: moment('2024-10-06T06:57:45.121Z').toDate(),
-      end: moment('2024-10-06T06:57:45.121Z').toDate(),
+      start: '2024-07-28',
+      title: "Media maratón, Azul"
+    },
+    {
+      start: '2024-10-06',
       title: "HI Race, Olavarria"
     },
     {
-      start: moment('2024-10-13T06:57:45.121Z').toDate(),
-      end: moment('2024-10-13T:57:45.121Z').toDate(),
+      start:'2024-10-13',
       title: "Maraton Major Chicago, USA"
     },
     {
-      start: moment('2024-10-26T06:57:45.121Z').toDate(),
-      end: moment('2024-10-26T06:57:45.121Z').toDate(),
+      start: '2024-10-26',
       title: "Heroes Raid Series, Tandil"
     }
   ];
@@ -43,7 +38,7 @@ export default function Calendario() {
             {
               events.map((item: any, index: number) => {
                 return (
-                  <li key={index} className="my-2">{item.title} - <span className="text-textHover">{moment(item.start).format('DD/MM/YYYY')}</span></li>
+                  <li key={index} className="my-2">{item.title} - <span className="text-textHover">{format(item.start,'long')}</span></li>
                 )
               })
             }
