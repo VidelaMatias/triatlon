@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import Footer from "../Footer/footer";
+import Footer from "@/components/Footer/footer";
 import Header from "../header/header"
 interface LayoutProps {
   children: ReactNode;
