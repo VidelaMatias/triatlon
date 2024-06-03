@@ -7,8 +7,26 @@ import img6 from '@/images/maraton3.jpg'
 import img7 from '@/images/img3.jpg'
 import Contact from '@/components/Contact/contact'
 import Link from 'next/link'
+import ArrowScrollToTop from '@/components/arrowScrollToTop/arrowScrollToTop'
+import { useEffect, useState } from 'react'
 
 export default function Home() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    window.addEventListener('scroll', toggleVisibility);
+    return () => {
+      window.removeEventListener('scroll', toggleVisibility);
+    };
+  }, []);
+
+  const toggleVisibility = () => {
+    if (window.scrollY > window.innerHeight / 2) {
+      setIsVisible(true);
+    } else {
+      setIsVisible(false);
+    }
+  };
 
   return (
 
@@ -38,7 +56,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className=' flex items-center justify-center bg-fixed bg-parallaxSwim bg-cover h-96'>
+      <section className=' flex items-center justify-center bg-initial md:bg-fixed bg-parallaxSwim bg-cover h-96'>
         <h1 className='text-5xl text-textHover uppercase'>SWIM</h1>
       </section>
 
@@ -56,7 +74,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className=' flex items-center justify-center bg-fixed bg-parallaxBike bg-cover h-96'>
+      <section className=' flex items-center justify-center bg-initial md:bg-fixed bg-parallaxBike bg-cover h-96'>
         <h1 className='text-5xl text-textHover uppercase'>Bike</h1>
       </section>
 
@@ -70,13 +88,17 @@ export default function Home() {
         <Image src={img4} width={300} alt="Ironman Llegada image" className='rounded-md'></Image>
       </section>
 
-      <section className='flex items-center justify-center bg-fixed bg-parallaxRun bg-cover h-96'>
+      <section className='flex items-center justify-center bg-initial md:bg-fixed bg-parallaxRun bg-cover h-96'>
         <h1 className='text-5xl text-textHover uppercase'>Run</h1>
       </section>
 
       <div className="w-full mb-4 flex xl:flex-row flex-col gap-10 items-center xl:items-start justify-around mt-8">
         <Contact />
       </div>
+
+      {isVisible && (
+        <ArrowScrollToTop />
+      )}
 
     </div>
 
