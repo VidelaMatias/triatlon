@@ -14,12 +14,19 @@ module.exports = {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+          'initialParallax': 'url("../public/background.JPG")',
+          'parallaxSwim': 'url("../public/background1.JPG")',
+          'parallaxBike': 'url("../public/background2.JPG")',
+          'parallaxRun': 'url("../public/background3.JPG")'
       },
-      colors: {
+      colors: { 
         bgprimary: 'var(--background-primary)',
         bgsecondary: 'var(--background-secondary)',
+        bgYellow: 'var(--background-yellow)',
         textPrimary:'var(--text-primary)',
-        textSecondary:'var(--text-secondary)'
+        textSecondary:'var(--text-secondary)',
+        buttonHover: 'var(--hover-primary)',
+        textHover: 'var(--background-yellow)',
       }
     },
     screens: {

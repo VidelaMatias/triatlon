@@ -1,4 +1,4 @@
-import img1 from '@/images/foto12.jpg'
+import img1 from '@/images/foto3.jpg'
 import img2 from '@/images/foto16.jpg'
 import img3 from '@/images/foto19.jpg'
 import Image from "next/image";
@@ -8,7 +8,7 @@ export default function Results() {
       <div className="p-5 lg:p-20 results">
         <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
 
-        <h3 className="text-2xl mb-2 text-textSecondary font-bold">2024</h3>
+        <h2 className="text-2xl mb-2 text-textHover font-bold">2024</h2>
         <ul>
           <li>
               <b>Maratón Lima, Peru.</b> -<b>- PB: 2h 41&apos; 38&apos;&apos;</b> Gral 38/2894 - Cat M18-34 14/689
@@ -29,7 +29,7 @@ export default function Results() {
             <b>Cruce Tandilia 28km (900 D+) - Tandil</b> - 2do general - 1ro categoría 28/34
           </li>
         </ul>
-        <h3 className="text-2xl mb-2 text-textSecondary font-bold">2023</h3>
+        <h2 className="text-2xl mb-2 text-textHover font-bold">2023</h2>
         <ul>
           <li>
             <b>Gran fondo 7 lagos, San Martin de los Andes, Arg.</b> 18 general - 3 categoría - 3h 12&apos;
@@ -65,7 +65,7 @@ export default function Results() {
           <li> <b>Half Ironman 70.3 Pucon, Chile</b> - 21 general - 4to categoría - <b>Clasificación al World Championship IM 70.3 Lahti, Finlandia</b></li>
         </ul>
 
-        <h3 className="text-2xl mb-2 text-textSecondary font-bold">2022</h3>
+        <h2 className="text-2xl mb-2 text-textHover font-bold">2022</h2>
         <ul>
           <li>
             <b>Half Ironman 70.3 Cozumel, Mexico</b> - 9no general - 7mo categoría
@@ -105,7 +105,7 @@ export default function Results() {
           </li>
         </ul>
 
-        <h3 className="text-2xl mb-2 text-textSecondary font-bold">2021</h3>
+        <h2 className="text-2xl mb-2 text-textHover font-bold">2021</h2>
         <ul>
           <li>
             <b>Triatlón Half Mar del plata, Arg.</b> - 2do categoría
@@ -135,7 +135,7 @@ export default function Results() {
             <b></b>
           </li>
         </ul>
-        <h3 className="text-2xl mb-2 text-textSecondary font-bold">2019</h3>
+        <h2 className="text-2xl mb-2 text-textHover font-bold">2019</h2>
         <ul>
           <li>
             <b>Maratón Mar del Plata,  Arg.</b> - Tiempo 3h 45&apos;

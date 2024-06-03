@@ -61,7 +61,7 @@ const Biography = () => {
       </div>
       <div className='text-center mb-5'>
         <p className="text-base m-4">¡Podés encontrar todos mis resultados aquí!</p>
-        <Link href="/results" aria-label="results" className='bg-textSecondary rounded-lg p-3 block text-center xl:inline font-semibold ml-2'>Ir a Resultados</Link>
+        <Link href="/results" aria-label="results" className='buttonPrimary'>Ir a Resultados</Link>
 
       </div>
     </>

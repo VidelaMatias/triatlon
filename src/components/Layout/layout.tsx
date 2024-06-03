@@ -1,18 +1,18 @@
 import { ReactNode } from "react";
-import Footer from "../footer/footer";
+import Footer from "../Footer/footer";
 import Header from "../header/header"
-
 interface LayoutProps {
   children: ReactNode;
 }
 
 const Layout: React.FC<LayoutProps> = ({ children }) => {
-    return (
-      <div>
-        <Header/>
-        <main>{children}</main>
-        <Footer />
-      </div>
-    );
-  }
-  export default Layout;
+  return (
+    <>
+      <Header />
+      <main className="main-container">{children}</main>
+      <Footer />
+    </>
+
+  );
+}
+export default Layout;

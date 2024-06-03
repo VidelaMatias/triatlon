@@ -3,73 +3,65 @@
 @tailwind utilities;
 
 :root {
-  --background-primary: #0e0e0e;
-  --background-secondary: #424141;
-  --text-primary: #fff;
-  --text-secondary:#fe5000;
+    --background-primary: #0e0e0e;
+    --background-secondary: #424141;
+    --background-yellow: rgb(255 238 4);
+    --hover-primary: rgb(101 11 255);
+    --text-primary: #fff;
+    --text-secondary: #fe5000;
 }
 
 html,
 body {
-  font-family: 'Nunito', sans-serif;
-  line-height: 1.6;
-  @apply h-full font-normal text-lg m-0 p-0 text-textPrimary bg-bgprimary;
-
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    @apply h-full font-normal text-lg m-0 p-0 text-textPrimary bg-bgprimary;
 }
 
 body {
-  overflow: auto!important;
+    overflow: auto !important;
 }
 
 div#__next {
-  height: 100%;
+    @apply h-full flex flex-col
+}
+.main-container {
+    flex:1;
 }
 
-.layout-background {
-  background-image: linear-gradient(
-    #062132,
-    #133745,
-    #193f4c,
-    #23525c,
-    #133745,
-    #062132
-  );
+.buttonPrimary {
+    @apply flex justify-center items-center text-black text-base font-semibold border-none bg-bgYellow m-auto mb-4 w-56 rounded-lg h-12 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
 }
 
-.bg-container {
-  position: relative;
-  width: 70% !important;
-  height: 600px;
-  margin: auto;
-  margin-top: 55%;
-}
-
-.biography p {
-  @apply text-base m-4;
-}
 .results {
-  ul {
-    margin-left: 10px;
-    li {
-      list-style: circle;
-      @apply m-4 text-base;
+    ul {
+        margin-left: 10px;
+        li {
+            list-style: circle;
+            @apply m-4 text-base;
+        }
     }
-  }
 }
 /*table*/
 table {
-  border: 1px solid gray;
-  th,
-  td {
-    border: 2px solid grey;
-    padding: 6px;
-  }
+    border: 1px solid gray;
+    th,
+    td {
+        border: 2px solid grey;
+        padding: 6px;
+    }
 }
 
-
 .divz-item {
-  img {
-      background-color: transparent!important;
-  }
+    img {
+        background-color: transparent !important;
+    }
+}
 
+.container {
+    height: 200vh; /* Altura suficiente para permitir el scroll */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }

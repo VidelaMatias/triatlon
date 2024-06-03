@@ -43,8 +43,7 @@ export default function Calendario() {
             {
               events.map((item: any, index: number) => {
                 return (
-
-                  <li key={index} className="mb-2">{item.title} - <b>{moment(item.start).format('DD/MM/YYYY')}</b></li>
+                  <li key={index} className="my-2">{item.title} - <span className="text-textHover">{moment(item.start).format('DD/MM/YYYY')}</span></li>
                 )
               })
             }

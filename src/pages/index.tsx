@@ -1,52 +1,84 @@
 import Image from 'next/image'
-import portada1 from './../images/portada1.png'
-import Card from '@/components/Card/card'
 import img1 from '@/images/foto24.jpg'
-import img2 from '@/images/foto17.jpg'
-import img3 from '@/images/foto14.jpg'
+import img2 from '@/images/trail.jpg'
+import img4 from '@/images/maraton1.jpg'
+import img5 from '@/images/maraton2.jpg'
+import img6 from '@/images/maraton3.jpg'
+import img7 from '@/images/img3.jpg'
 import Contact from '@/components/Contact/contact'
-import Carousel from '@/components/Carousel/carousel'
+import Link from 'next/link'
 
 export default function Home() {
 
   return (
-    <>
-      <div>
-        <div className="w-full mb-4">
-          <Image src={portada1} alt="portada" height={300} className="w-full" />
+
+    <div>
+      <div className='flex items-center justify-center bg-fixed bg-initialParallax bg-contain lg:bg-cover h-48 lg:h-[40rem] bg-no-repeat'></div>
+
+      <section id="biography-section" className='w-full flex flex-col lg:flex-row p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
+        <div className='flex flex-col w-full lg:w-1/2 gap-10 p-8 '>
+          <h1 className='text-4xl font-semibold text-center text-white'>Biografía</h1>
+          <div className='text-xl p-4 text-center'>
+            <ul>
+              <li>Triatleta</li>
+              <li>Maratonista</li>
+              <li>Trail</li>
+              <li>MTB & Ruta</li>
+              <li>Natación</li>
+            </ul>
+          </div>
+          <Link href={'/bio'} aria-label={'Leer Biografía'} className='buttonPrimary'>Leer Biografía</Link>
         </div>
-
-        <div className='flex flex-col lg:flex-row columns-3 justify-between p-4 items-center gap-10'>
-
-          <Card
-            title={'Biografía'}
-            description={'Oriundo de Azul, Bs. As, Argentina. Triatleta amateur, maratonista, ciclista, runner.\n Disfruto del deporte como estilo de vida.'}
-            image={img1}
-            btnLabel={'Ir a biografía completa'}
-            btnLink={'/bio'}/>
-
-          <Card
-            title={'Resultados'}
-            description={'Mira mis resultados obtenidos en competiciones de triatlón y running a nivel regional e internacional.'}
-            image={img2}
-            btnLabel={'Ir a Resultados'}
-            btnLink={'/results'}/>
-
-          <Card
-            title={'Calendario'}
-            description={'Podés encontrar el calendario con mis competencias futuras.'}
-            image={img3}
-            btnLabel={'Ir a Calendario'}
-            btnLink={'/calendar'}/>
+        <div className='w-full lg:w-1/2 flex gap-2 flex-col lg:flex-row justify-around items-center'>
+          <div className='flex flex-col gap-2 justify-evenly items-center'>
+            <Image src={img7} width={250} alt="Bike" className='rounded-md'></Image>
+            <Image src={img2} width={250} alt="Tandil Adventure Image" className='rounded-md'></Image>
+          </div>
+          <Image src={img1} width={300} alt="Ironman Finsher image" className='rounded-md'></Image>
         </div>
+      </section>
 
-      </div>
+      <section className=' flex items-center justify-center bg-fixed bg-parallaxSwim bg-cover h-96'>
+        <h1 className='text-5xl text-textHover uppercase'>SWIM</h1>
+      </section>
+
+      <section id="results-section" className='w-full grid grid-cols-1 md:grid-cols-3 gap-4 p-5 bg-bgprimary h-auto items-center'>
+        <div className='flex flex-col w-full gap-10 p-8'>
+          <h1 className='text-4xl font-semibold text-center text-white'>Tiempos</h1>
+          <h2 className='text-xl p-4 text-center'>¡Todos mis mejores tiempos en las distintas distancias!</h2>
+          <Link href={'/records'} aria-label={'Ir a Tiempos'} className='buttonPrimary'>Ir a Tiempos</Link>
+        </div>
+        <Image src={img6} width={300} alt="Ironman Llegada image" className='rounded-md m-auto'></Image>
+        <div className='flex flex-col w-full gap-10 p-8 '>
+          <h1 className='text-4xl font-semibold text-center text-white'>Resultados</h1>
+          <h2 className='text-xl p-4 text-center'>Mira mis resultados obtenidos en competiciones de triatlón, ciclismo y running a nivel regional e internacional.</h2>
+          <Link href={'/results'} aria-label={'Ir a Resultados'} className='buttonPrimary'>Ir a Resultados</Link>
+        </div>
+      </section>
+
+      <section className=' flex items-center justify-center bg-fixed bg-parallaxBike bg-cover h-96'>
+        <h1 className='text-5xl text-textHover uppercase'>Bike</h1>
+      </section>
+
+      <section id="calendar-section" className='w-full flex flex-col lg:flex-row items-center p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
+        <Image src={img5} width={300} alt="Ironman Image" className='rounded-md'></Image>
+        <div className='flex flex-col w-full gap-10 p-8 '>
+          <h1 className='text-4xl font-semibold text-center text-white'>Calendario</h1>
+          <h2 className='text-xl p-4 text-center'>Visita mi calendario de competencias</h2>
+          <Link href={'/calendar'} aria-label={'Ver Calendario'} className='buttonPrimary'>Ver Calendario</Link>
+        </div>
+        <Image src={img4} width={300} alt="Ironman Llegada image" className='rounded-md'></Image>
+      </section>
+
+      <section className='flex items-center justify-center bg-fixed bg-parallaxRun bg-cover h-96'>
+        <h1 className='text-5xl text-textHover uppercase'>Run</h1>
+      </section>
 
       <div className="w-full mb-4 flex xl:flex-row flex-col gap-10 items-center xl:items-start justify-around mt-8">
         <Contact />
       </div>
 
-    </>
+    </div>
 
   )
 }
