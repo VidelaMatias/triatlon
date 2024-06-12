@@ -25,7 +25,9 @@ module.exports = {
         bgYellow: 'var(--background-yellow)',
         textPrimary:'var(--text-primary)',
         textSecondary:'var(--text-secondary)',
+        textAlternative:'var(--text-alternative)',
         buttonHover: 'var(--hover-primary)',
+        buttonDisabled:'var(--background-disabled)',
         textHover: 'var(--background-yellow)',
       }
     },

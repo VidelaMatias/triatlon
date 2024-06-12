@@ -3,7 +3,7 @@ import type { AppProps } from 'next/app'
 import '../public/globals.scss'
 import Head from "next/head";
 type AppPropsAny = AppProps & {
-    Component: any
+    Component: React.ComponentType;
     pageProps: any
 }
 

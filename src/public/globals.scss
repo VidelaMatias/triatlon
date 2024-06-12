@@ -8,29 +8,46 @@
     --background-yellow: rgb(255 238 4);
     --hover-primary: rgb(101 11 255);
     --text-primary: #fff;
-    --text-secondary: #fe5000;
+    --text-secondary: #222222;
+    --text-alternative: #fe5000;
+    --background-disabled:#ebebeb;
 }
 
 html,
 body {
     font-family: 'Nunito', sans-serif;
     line-height: 1.6;
-    @apply h-full font-normal text-lg m-0 p-0 text-textPrimary bg-bgprimary;
+    @apply h-full font-normal text-base m-0 p-0 text-textPrimary bg-bgprimary;
 }
 
 body {
     overflow: auto !important;
 }
-
+.modal {
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
 div#__next {
-    @apply h-full flex flex-col
+    @apply h-full flex flex-col;
 }
 .main-container {
-    flex:1;
+    flex: 1;
 }
 
+/**Buttons**/
 .buttonPrimary {
-    @apply flex justify-center items-center text-black text-base font-semibold border-none bg-bgYellow m-auto mb-4 w-56 rounded-lg h-12 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
+    @apply flex justify-center items-center text-black text-base font-semibold border-none bg-bgYellow m-auto mb-4 p-4 rounded-lg h-10 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
+}
+
+.buttonSecondary {
+    @apply flex justify-center items-center text-white text-base font-semibold border-none p-4 bg-bgsecondary m-auto mb-4 rounded-lg h-10 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
+}
+
+/** INPUT */
+.input {
+    @apply text-sm p-2 text-textSecondary w-full rounded-md;
 }
 
 .results {
@@ -64,4 +81,12 @@ table {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+.navItemMobile {
+    @apply block text-sm px-2 text-textPrimary py-4 hover:text-textHover transition duration-300;
+}
+
+.navItem {
+    @apply block mt-4 lg:inline-block lg:mt-0 text-textPrimary  font-medium hover:text-textHover mr-4;
 }

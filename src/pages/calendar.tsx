@@ -5,16 +5,20 @@ export default function Calendario() {
   const events = [
 
     {
-      start: '2024-06-09',
-      title: "Duatlon, Rauch"
-    },
-    {
       start: '2024-06-30',
       title: "Vuelta a los Bosques, MTB Tandil"
     },
     {
+      start: '2024-07-14',
+      title: "Duatlon, Azul"
+    },
+    {
       start: '2024-07-28',
       title: "Media maratón, Azul"
+    },
+    {
+      start: '2024-08-25',
+      title: "Maraton ciudad de San Rafael, Mendoza"
     },
     {
       start: '2024-10-06',

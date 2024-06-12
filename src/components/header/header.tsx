@@ -1,51 +1,60 @@
 'use client';
 
 import Link from 'next/link'
+import HeaderMobile from './headerMobile';
+import { useEffect, useState } from 'react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faBars } from '@fortawesome/free-solid-svg-icons';
 
 const Header = () => {
+  const [openMobileMenu, setOpenMobileMenu] = useState<boolean>(false);
 
-  const toggle = () => {
-    const menu = document.querySelector(".mobile-menu");
-    menu!.classList.toggle("hidden");
+  const onMobileMenuHandler = () => {
+    setOpenMobileMenu(!openMobileMenu)
   }
+
+  const handleResize = () => {
+    setOpenMobileMenu(false)
+  };
+
+  useEffect(() => {
+    window.addEventListener("resize", handleResize);
+    return () => { 
+      window.removeEventListener("resize", handleResize);
+    };
+  }, []);
 
   return (
     <header>
-      <nav className="flex items-center justify-between flex-wrap bg-bgprimary p-2 lg:h-16 h-12">
+      <nav className="flex items-center justify-between flex-wrap bg-bgsecondary p-2 lg:h-16 h-12">
         <div className="block lg:hidden">
-          <button data-testid="menu-btn" onClick={toggle} className="flex items-center px-3 py-2 border rounded text-textHover border-textHover hover:text-textPrimary hover:border-textPrimary">
-            <svg className="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" /></svg>
+          <button data-testid="menu-btn" onClick={onMobileMenuHandler} className="flex items-center px-3 py-2 border rounded text-textHover border-textHover hover:text-textPrimary hover:border-textPrimary">
+            <FontAwesomeIcon icon={faBars} />
           </button>
         </div>
 
-        <div id="mobile-menu" className="hidden mobile-menu bg-bgprimary hover:text-textHover text-center w-36 left-0 absolute top-11 rounded-br-md">
-          <ul>
-            <li><Link href="/" data-testid="inicio-link-mobile" className="block text-sm px-2 text-textPrimary py-4 hover:text-textHover transition duration-300">Inicio</Link></li>
-            <li><Link href="/bio" data-testid="biography-link-mobile" className="block text-sm px-2 text-textPrimary py-4 hover:text-textHover transition duration-300">Biografía</Link></li>
-            <li><Link href="/results" data-testid="results-link-mobile" className="block text-sm px-2 py-4 text-textPrimary hover:text-textHover transition duration-300">Resultados</Link></li>
-            <li><Link href="/calendar" data-testid="calendar-link-mobile" className="block text-sm px-2 py-4 text-textPrimary hover:text-textHover transition duration-300">Calendario</Link></li>
-            <li><Link href="/records" data-testid="records-link-mobile" className="block text-sm px-2 py-4 text-textPrimary hover:text-textHover transition duration-300">Tiempos</Link></li>
-          </ul>
-        </div>
+        {openMobileMenu &&
+          <HeaderMobile></HeaderMobile>
+        }
 
         <div id="desktop-menu" className="w-full hidden justify-center flex-grow lg:flex lg:items-center lg:w-auto">
           <div className="text-md">
-            <Link href="/" data-testid="inicio-link" className="block mt-4 lg:inline-block lg:mt-0 text-textPrimary font-medium hover:text-textHover mr-4">
+            <Link href="/" data-testid="inicio-link" className="navItem">
               Inicio
             </Link>
-            <Link href="/bio" data-testid="biography-link" className="block mt-4 lg:inline-block lg:mt-0 text-textPrimary font-medium hover:text-textHover mr-4">
+            <Link href="/bio" data-testid="biography-link" className="navItem">
               Biografía
             </Link>
-            <Link href="/results" data-testid="results-link" className="block mt-4 lg:inline-block lg:mt-0 text-textPrimary  font-medium hover:text-textHover mr-4">
+            <Link href="/results" data-testid="results-link" className="navItem">
               Resultados
             </Link>
-            <Link href="/calendar" data-testid="calendar-link" className="block mt-4 lg:inline-block lg:mt-0 text-textPrimary font-medium hover:text-textHover mr-4">
+            <Link href="/calendar" data-testid="calendar-link" className="navItem">
               Calendario
             </Link>
-            <Link href="/records" data-testid="records-link" className="block mt-4 lg:inline-block font-medium lg:mt-0 text-textPrimary hover:text-textHover">
+            <Link href="/records" data-testid="records-link" className="navItem">
               Mejores Tiempos
             </Link>
-          </div>
+          </div> 
         </div>
       </nav>
     </header>
