@@ -10,6 +10,12 @@ export default function Results() {
 
       <h2 className="text-2xl mb-2 text-textHover font-bold">2024</h2>
       <ul>
+      <li>
+          <b>Vuelta a los Bosques en parejas (60km), MTB.</b>88/300 gral 
+        </li>
+        <li>
+          <b>Correcaminata 8km, Azul. </b> 5to general. 1ro categoría M30-34
+        </li>
         <li>
           <b>Duatlon 3-20-3, Rauch. </b> 4to general. 1ro categoría M30-34
         </li>
