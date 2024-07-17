@@ -5,10 +5,6 @@ export default function Calendario() {
   const events = [
 
     {
-      start: '2024-07-14',
-      title: "Duatlon, Azul"
-    },
-    {
       start: '2024-07-28',
       title: "Media maratón, Azul"
     },
