@@ -3,11 +3,6 @@ import { format } from "@formkit/tempo";
 export default function Calendario() {
 
   const events = [
-
-    {
-      start: '2024-07-28',
-      title: "Media maratón, Azul"
-    },
     {
       start: '2024-10-06',
       title: "HI Race, Olavarria"
