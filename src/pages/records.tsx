@@ -64,92 +64,135 @@ export default function Records() {
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 p-5 ">
             <div>
-                <h2 className="text-2xl text-textHover m-4">Maratón</h2>
-                <table className="table-auto">
-                    <thead>
-                        <tr>
-                            <th>Lugar</th>
-                            <th>Tiempo</th>
-                            <th>Año</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Lima, Peru</td>
-                            <td>2:41:38</td>
-                            <td>2024</td>
-                        </tr>
-                        <tr>
-                            <td>Paris, Francia</td>
-                            <td>2:47:53</td>
-                            <td>2023</td>
-                        </tr>
-                        <tr>
-                            <td>Rosario, Arg.</td>
-                            <td>2:51:16</td>
-                            <td>2022</td>
-                        </tr>
-                        <tr>
-                            <td>Buenos Aires, Arg.</td>
-                            <td>3:02:53</td>
-                            <td>2021</td>
-                        </tr>
-                        <tr>
-                            <td>Mar del Plata, Arg.</td>
-                            <td>3:44:59</td>
-                            <td>2019</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <div>
-                <h2 className="text-2xl text-textHover m-4">30k running</h2>
-                <table className="table-auto">
-                    <thead>
-                        <tr>
-                            <th>Lugar</th>
-                            <th>Tiempo</th>
-                            <th>Año</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Buenos Aires, Arg.</td>
-                            <td>1:50:16</td>
-                            <td>2023</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <div>
-                <h2 className="text-2xl text-textHover m-4">Medio Maratón</h2>
-                <table className="table-auto">
-                    <thead>
-                        <tr>
-                            <th>Lugar</th>
-                            <th>Tiempo</th>
-                            <th>Año</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Azul, Arg.</td>
-                            <td>1:14:50 (+200dn)</td>
-                            <td>2024</td>
-                        </tr>
-                        <tr>
-                            <td>Tandil, Arg.</td>
-                            <td>1:14:20</td>
-                            <td>2023</td>
-                        </tr>
-                        <tr>
-                            <td>Buenos Aires, Arg.</td>
-                            <td>1:16:25</td>
-                            <td>2022</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+                    <h2 className="text-2xl text-textHover m-4">50k Trail Running</h2>
+                    <table className="table-auto">
+                        <thead>
+                            <tr>
+                                <th>Lugar</th>
+                                <th>Tiempo</th>
+                                <th>Desnivel</th>
+                                <th>Año</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Epic Patagonia. Villa la Angostura.</td>
+                                <td>6:16:16</td>
+                                <td>2800m</td>
+                                <td>2024</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h2 className="text-2xl text-textHover m-4">45k Trail Running</h2>
+                    <table className="table-auto">
+                        <thead>
+                            <tr>
+                                <th>Lugar</th>
+                                <th>Tiempo</th>
+                                <th>Desnivel</th>
+                                <th>Año</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Tandil, Arg.</td>
+                                <td>3:48:16</td>
+                                <td>1500m</td>
+                                <td>2024</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div>
+                    <h2 className="text-2xl text-textHover m-4">Maratón</h2>
+                    <table className="table-auto">
+                        <thead>
+                            <tr>
+                                <th>Lugar</th>
+                                <th>Tiempo</th>
+                                <th>Año</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lima, Peru</td>
+                                <td>2:41:38</td>
+                                <td>2024</td>
+                            </tr>
+                            <tr>
+                                <td>Paris, Francia</td>
+                                <td>2:47:53</td>
+                                <td>2023</td>
+                            </tr>
+                            <tr>
+                                <td>Rosario, Arg.</td>
+                                <td>2:51:16</td>
+                                <td>2022</td>
+                            </tr>
+                            <tr>
+                                <td>Buenos Aires, Arg.</td>
+                                <td>3:02:53</td>
+                                <td>2021</td>
+                            </tr>
+                            <tr>
+                                <td>Mar del Plata, Arg.</td>
+                                <td>3:44:59</td>
+                                <td>2019</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h2 className="text-2xl text-textHover m-4">30k running</h2>
+                    <table className="table-auto">
+                        <thead>
+                            <tr>
+                                <th>Lugar</th>
+                                <th>Tiempo</th>
+                                <th>Año</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Buenos Aires, Arg.</td>
+                                <td>1:50:16</td>
+                                <td>2023</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h2 className="text-2xl text-textHover m-4">Medio Maratón</h2>
+                    <table className="table-auto">
+                        <thead>
+                            <tr>
+                                <th>Lugar</th>
+                                <th>Tiempo</th>
+                                <th>Año</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Azul, Arg.</td>
+                                <td>1:14:50 (+200dn)</td>
+                                <td>2024</td>
+                            </tr>
+                            <tr>
+                                <td>Tandil, Arg.</td>
+                                <td>1:14:20</td>
+                                <td>2023</td>
+                            </tr>
+                            <tr>
+                                <td>Buenos Aires, Arg.</td>
+                                <td>1:16:25</td>
+                                <td>2022</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
     )

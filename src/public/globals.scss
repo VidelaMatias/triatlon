@@ -55,7 +55,10 @@ div#__next {
         margin-left: 10px;
         li {
             list-style: circle;
-            @apply m-4 text-base;
+            @apply m-4 text-base flex flex-row gap-2;
+            >span {
+                @apply text-lime-500;
+            }
         }
     }
 }
