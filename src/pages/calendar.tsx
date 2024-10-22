@@ -2,8 +2,8 @@ import { format } from "@formkit/tempo";
 
 export default function Calendario() {
 
-  const events = [
- 
+  const events: any = [
+  
   ];
 
   return (
