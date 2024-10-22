@@ -55,7 +55,6 @@ const BiographyComponent = () => {
         <p>
           Mi más reciente logro y más importante a nivel deportivo fue participar en un full Ironman en Italia, Emilia Romagna donde logré 9hs 8 minutos.
         </p>
-        <p>Mis próximo <Link href="/ca  lendar">objetivo</Link> es prepararme para bajar mi personal best en el maratón de Chicago y llegar de la mejor forma a la temporada de triatlón 2024/2025.</p>
         <Image src={img4} alt="image224" height={300} priority={false} className='block m-auto'></Image>
       </div>
   )

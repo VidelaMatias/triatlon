@@ -11,6 +11,12 @@ export default function Results() {
 
       <h2 className="text-2xl mb-2 text-textHover font-bold">2024</h2>
       <ul>
+      <li>
+          <b>Major Maraton Chicago, Estados Unidos </b> - <TrophyIcon /><span> 2h 41. Sub 600 General.</span>
+        </li>
+       <li>
+          <b>21k HI Race, Sierras Bayas. </b>- <TrophyIcon /><span> 2do General</span>
+        </li>
         <li>
           <b>Ultra Trail Running. 45k. Tandil, Argentina.</b>- <TrophyIcon /><span>2do general. 1ero cat M30-39</span>
         </li>

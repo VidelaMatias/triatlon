@@ -3,18 +3,7 @@ import { format } from "@formkit/tempo";
 export default function Calendario() {
 
   const events = [
-    {
-      start: '2024-10-06',
-      title: "HI Race, Olavarria"
-    },
-    {
-      start:'2024-10-13',
-      title: "Maraton Major Chicago, USA"
-    },
-    {
-      start: '2024-10-26',
-      title: "Heroes Raid Series, Tandil"
-    }
+ 
   ];
 
   return (
