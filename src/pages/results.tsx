@@ -12,6 +12,9 @@ export default function Results() {
       <h2 className="text-2xl mb-2 text-textHover font-bold">2024</h2>
       <ul>
       <li>
+          <b>Heroes Raid Series 10k+10k, Tandil, Arg.</b>- <TrophyIcon /><span> 1ero general</span>
+        </li>
+      <li>
           <b>Major Maraton Chicago, Estados Unidos. </b> - <TrophyIcon /><span> 2h 41. Sub 600 General.</span>
         </li>
        <li>
