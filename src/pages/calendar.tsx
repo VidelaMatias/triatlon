@@ -3,7 +3,6 @@ import { format } from "@formkit/tempo";
 export default function Calendario() {
 
   const events: any = [
-    { title: 'La Etapa 33km / 1600+ . San Martin de los Andes, Arg.', start: '2024-12-01' },
     { title: 'Triatlon Short.  Azul, Arg.', start: '2025-01-04' },
     { title: 'Ironman 70.3. Punta del Este, Uruguay.', start: '2025-03-09' },
     { title: 'Tandil Adventure. Tandil, Arg.', start: '2025-05-06' },
