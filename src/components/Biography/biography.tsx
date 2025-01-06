@@ -13,7 +13,7 @@ const BiographyComponent = () => {
           Soy de Azul, Buenos Aires, Argentina. Actualmente viviendo en Tandil, Buenos Aires.
         </p>
         <p>
-          Tengo 29 años. Desde chico me gustó hacer deporte como hobby. He practicado tenis, padel, futbol, basquet, hockey, running, natación, entre otros.
+          Tengo 30 años. Desde chico me gustó hacer deporte como hobby. He practicado tenis, padel, futbol, basquet, hockey, running, natación, entre otros.
         </p>
         <p>
           Siempre me gustó ver competiciones de triatlón y deseaba algun día poder participar de uno.

@@ -8,22 +8,27 @@ export default function Results() {
 
     <div className="p-5 lg:p-20 results">
       <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Resultados</h1>
-
+      <h2 className="text-2xl mb-2 text-textHover font-bold">2025</h2>
+      <ul>
+        <li>
+          <b>Triatlón Short Azul, Arg.</b> - <TrophyIcon /><span>10mo general. 2to cat M30-39</span>
+        </li>
+      </ul>
       <h2 className="text-2xl mb-2 text-textHover font-bold">2024</h2>
       <ul>
-      <li>
+        <li>
           <b>La Etapa- 33km 1700D+ - San Martin de los Andes</b> - <TrophyIcon /><span>9no general. 5to cat M30-39</span>
         </li>
-      <li>
+        <li>
           <b>Correcaminata 5k Cadral, Azul. </b> - <TrophyIcon /><span>2do general. 15:56</span>
         </li>
-      <li>
+        <li>
           <b>Heroes Raid Series 10k+10k, Tandil, Arg.</b>- <TrophyIcon /><span> 1ero general</span>
         </li>
-      <li>
+        <li>
           <b>Major Maraton Chicago, Estados Unidos. </b> - <TrophyIcon /><span> 2h 41. Sub 600 General.</span>
         </li>
-       <li>
+        <li>
           <b>21k HI Race, Sierras Bayas. </b>- <TrophyIcon /><span> 2do General</span>
         </li>
         <li>

@@ -3,14 +3,14 @@ import { format } from "@formkit/tempo";
 export default function Calendario() {
 
   const events: any = [
-    { title: 'Triatlon Short.  Azul, Arg.', start: '2025-01-04' },
+    { title: 'Duatlon del Pueblo,Gonzalez Chavez, Arg.', start: '2025-02-09' },
     { title: 'Ironman 70.3. Punta del Este, Uruguay.', start: '2025-03-09' },
-    { title: 'Tandil Adventure. Tandil, Arg.', start: '2025-05-06' },
+    { title: 'Traileros Trail. Tandil, Arg.', start: '2025-04-13' },
+    { title: 'Champa Ultra Trail, Cordoba, Arg.', start: '2025-05-06' },
     { title: 'Ultra trail Turmalina 66k. Cordoba.', start: '2025-06-07' },
     { title: '30k new balance. Buenos Aires, Arg.', start: '2025-07-07' },
     { title: '21k Buenos Aires, Arg.', start: '2025-08-25' },
     { title: 'Maraton Buenos Aires, Arg.', start: '2025-09-22' },
-    { title: 'Hombre de Piedra. Tandil, Arg.', start: '2025-09-28' },
     { title: 'Heroes Raid Tandil. Tandil, Arg.', start: '2025-10-20' },
     { title: 'Maraton Nueva York, USA', start: '2025-11-04' }
   ];
