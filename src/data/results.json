@@ -16,7 +16,7 @@
             "ciudad": "Mar del Plata",
             "pais": "Argentina",
             "distancia": "1.9km - 90km - 21.1km ",
-            "puesto_general": 12,
+            "puesto_general": "12",
             "puesto_categoria": "2",
             "tiempo": null
         },
@@ -135,7 +135,7 @@
             "ciudad": "Azul",
             "pais": "Argentina",
             "distancia": "10km",
-            "puesto_general": 2,
+            "puesto_general": "2",
             "puesto_categoria": "2",
             "tiempo": null
         },
@@ -219,7 +219,7 @@
             "pais": "Argentina",
             "distancia": "5km",
             "puesto_general": "1",
-            "puesto_categoria": 1,
+            "puesto_categoria": "1",
             "tiempo": null
         },
         {
@@ -300,7 +300,7 @@
             "pais": "Italia",
             "distancia": "5km",
             "puesto_general": "1",
-            "puesto_categoria": 1,
+            "puesto_categoria": "1",
             "tiempo": null
         },
         {
@@ -356,7 +356,7 @@
             "pais": "Argentina",
             "distancia": "5km",
             "puesto_general": "2",
-            "puesto_categoria": 1,
+            "puesto_categoria": "1",
             "tiempo": "15:56"
         },
         {
@@ -365,7 +365,7 @@
             "pais": "Argentina",
             "distancia": "10k+10k",
             "puesto_general": "1",
-            "puesto_categoria": 1,
+            "puesto_categoria": "1",
             "tiempo": null
         },
         {
@@ -383,7 +383,7 @@
             "pais": "Argentina",
             "distancia": "21km",
             "puesto_general": "2",
-            "puesto_categoria": 2,
+            "puesto_categoria": "2",
             "tiempo": null
         },
         {
@@ -482,7 +482,7 @@
             "pais": "Argentina",
             "distancia": "4km - 30km - 4km",
             "puesto_general": "1",
-            "puesto_categoria": 1,
+            "puesto_categoria": "1",
             "tiempo": null
         },
         {
@@ -503,7 +503,7 @@
             "pais": "Argentina",
             "distancia": "700m - 20km - 5km",
             "puesto_general": "10",
-            "puesto_categoria": 2,
+            "puesto_categoria": "2",
             "tiempo": null
         }
     ]
