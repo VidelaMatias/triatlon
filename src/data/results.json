@@ -505,6 +505,15 @@
             "puesto_general": "10",
             "puesto_categoria": "2",
             "tiempo": null
+        },
+        {
+            "carrera": "Run Altas Cumbres",
+            "ciudad": "Villa Cura Brochero, Cordoba",
+            "pais": "Argentina",
+            "distancia": "21km",
+            "puesto_general": "3",
+            "puesto_categoria": "1",
+            "tiempo": null
         }
     ]
 }

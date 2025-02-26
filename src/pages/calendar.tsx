@@ -6,16 +6,15 @@ import MountainIcon from "@/components/mountainIcon";
 export default function Calendario() {
 
   const events: any = [
-    { title: 'Run Altas Cumbres 42k, Cordoba, Arg.', start: '2025-02-22', icon: <><RunIcon /><MountainIcon /></> },
     { title: 'Ironman 70.3. Punta del Este, Uruguay.', start: '2025-03-09', icon: <><SwimIcon /><BikeIcon /><RunIcon /></> },
     { title: 'Irving Marathon, Dallas, USA.', start: '2025-03-30', icon: <RunIcon /> },
     { title: 'Traileros Trail. Tandil, Arg.', start: '2025-04-13', icon: <><RunIcon /><MountainIcon /></> },
-    { title: 'Champa Ultra Trail 42k, Cordoba, Arg.', start: '2025-05-06', icon: <><RunIcon /><MountainIcon /></> },
+    { title: 'Champa Ultra Trail 42k, Cordoba, Arg.', start: '2025-05-04', icon: <><RunIcon /><MountainIcon /></> },
     { title: 'Ultra trail Turmalina 66k. Cordoba.', start: '2025-06-07', icon: <><RunIcon /><MountainIcon /></> },
-    { title: 'New Balance 30k. Buenos Aires, Arg.', start: '2025-07-07', icon: <RunIcon /> },
     { title: 'Maraton Buenos Aires, Arg.', start: '2025-09-22', icon: <RunIcon /> },
     { title: 'Heroes Raid Tandil. Tandil, Arg.', start: '2025-10-20', icon: <><RunIcon /><MountainIcon /></> },
-    { title: 'Maraton Nueva York, USA', start: '2025-11-04', icon: <RunIcon /> },
+    { title: 'Gran Fondo 7 Lagos - Villa La Angostura', start: '2025-11-24', icon: <BikeIcon /> },
+    { title: 'La Etapa 33k - Villa La Angostura', start: '2025-11-30', icon: <RunIcon /> },
   ];
 
   return (
