@@ -514,6 +514,15 @@
             "puesto_general": "3",
             "puesto_categoria": "1",
             "tiempo": null
+        },
+        {
+            "carrera": "Ironman 70.3",
+            "ciudad": "Punta del Este",
+            "pais": "Uruguay",
+            "distancia": "1500m - 90km - 21km",
+            "puesto_general": "33",
+            "puesto_categoria": "5",
+            "tiempo":"4h 27'"
         }
     ]
 }

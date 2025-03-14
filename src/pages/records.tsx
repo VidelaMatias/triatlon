@@ -38,6 +38,11 @@ export default function Records() {
                         </thead>
                         <tbody>
                             <tr>
+                                <td>Punta del Este, Uruguay</td>
+                                <td>4:27:02</td>
+                                <td>2025</td>
+                            </tr>
+                            <tr>
                                 <td>San Juan, Argentina</td>
                                 <td>4:23:02</td>
                                 <td>2024</td>
