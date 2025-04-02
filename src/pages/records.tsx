@@ -22,7 +22,7 @@ const recordsData: RecordCategory[] = [
             { place: "San Juan, Argentina", time: "4:23:02", year: 2024 },
             { place: "Lahti, Finlandia", time: "4:40:02", year: 2023 },
             { place: "Pucón, Chile", time: "4:37:37", year: 2023 },
-            { place: "Cozumel, Mexico", time: "4:34:03", year: 2022 } 
+            { place: "Cozumel, Mexico", time: "4:34:03", year: 2022 }  
         ]
     },
     {
