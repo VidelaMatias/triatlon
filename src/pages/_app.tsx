@@ -1,29 +1,20 @@
 import Layout from "@/components/Layout/layout";
-import type { AppProps } from 'next/app'
-import '../public/globals.scss'
+import type { AppProps } from "next/app";
+import "@/styles/globals.scss";
 import Head from "next/head";
-import { Suspense } from "react";
-import Loader from "@/components/Loader/loader";
-import { Analytics } from "@vercel/analytics/react"
+import { Analytics } from "@vercel/analytics/react";
 
-type AppPropsAny = AppProps & {
-    Component: React.ComponentType;
-    pageProps: any
-}
-
-export default function MyApp({ Component, pageProps }: AppPropsAny) {
+export default function MyApp({ Component, pageProps }: AppProps) {
     return (
         <>
             <Head>
                 <title key="title">Matias Videla</title>
-                <meta key="description" name="description" content={'Matias Videla Triatleta'} />
+                <meta key="description" name="description" content="Matias Videla Triatleta" />
             </Head>
+            <Analytics />
             <Layout>
-                <Analytics />
-                <Suspense fallback={ <Loader/>}>
-                    <Component {...pageProps} />
-                </Suspense>
+                <Component {...pageProps} />
             </Layout>
         </>
-    )
+    );
 }

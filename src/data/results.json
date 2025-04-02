@@ -523,6 +523,15 @@
             "puesto_general": "33",
             "puesto_categoria": "5",
             "tiempo":"4h 27'"
+        },
+        {
+            "carrera": "Maraton",
+            "ciudad": "Irving",
+            "pais": "Texas, Estados Unidos",
+            "distancia": "42.2km",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo":"2h 36'"
         }
     ]
 }
