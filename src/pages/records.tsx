@@ -14,7 +14,7 @@ const recordsData: RecordCategory[] = [
     {
         title: "Ironman",
         data: [{ place: "Emilia Romagna, Italia", time: "9:08:13", year: 2023 }]
-    },
+    }, 
     {
         title: "Half Ironman 70.3",
         data: [
