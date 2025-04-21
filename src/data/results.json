@@ -498,22 +498,31 @@
 
     "2025": [
         {
-            "carrera": "Triatlon Short",
-            "ciudad": "Azul",
+            "carrera": "Travesía de los Cerros",
+            "ciudad": "Villa La Angostura",
             "pais": "Argentina",
-            "distancia": "700m - 20km - 5km",
-            "puesto_general": "10",
+            "distancia": "21k",
+            "puesto_general": "3",
             "puesto_categoria": "2",
-            "tiempo": null
+            "tiempo":"2h 59'"
         },
         {
-            "carrera": "Run Altas Cumbres",
-            "ciudad": "Villa Cura Brochero, Cordoba",
+            "carrera": "Traileros Tandil",
+            "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "21km",
-            "puesto_general": "3",
+            "distancia": "10k",
+            "puesto_general": "4",
+            "puesto_categoria": "3",
+            "tiempo":null
+        },
+        {
+            "carrera": "Maraton",
+            "ciudad": "Irving",
+            "pais": "Texas, Estados Unidos",
+            "distancia": "42.2km",
+            "puesto_general": "1",
             "puesto_categoria": "1",
-            "tiempo": null
+            "tiempo":"2h 36'"
         },
         {
             "carrera": "Ironman 70.3",
@@ -525,13 +534,23 @@
             "tiempo":"4h 27'"
         },
         {
-            "carrera": "Maraton",
-            "ciudad": "Irving",
-            "pais": "Texas, Estados Unidos",
-            "distancia": "42.2km",
-            "puesto_general": "1",
+            "carrera": "Run Altas Cumbres",
+            "ciudad": "Villa Cura Brochero, Cordoba",
+            "pais": "Argentina",
+            "distancia": "21km",
+            "puesto_general": "3",
             "puesto_categoria": "1",
-            "tiempo":"2h 36'"
-        }
+            "tiempo": null
+        },
+        {
+            "carrera": "Triatlon Short",
+            "ciudad": "Azul",
+            "pais": "Argentina",
+            "distancia": "700m - 20km - 5km",
+            "puesto_general": "10",
+            "puesto_categoria": "2",
+            "tiempo": null
+        } 
+
     ]
 }
