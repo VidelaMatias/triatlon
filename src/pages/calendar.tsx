@@ -12,12 +12,11 @@ type Event = {
 
 export default function Calendario() {
   const events: Event[] = [
-    { title: "Champa Ultra Trail 42k, Cordoba, Arg.", start: "2025-05-04", icon: <><RunIcon /><MountainIcon /></> },
-    { title: "Ultra trail Turmalina 66k. Cordoba.", start: "2025-06-07", icon: <><RunIcon /><MountainIcon /></> },
     { title: "Tandil Ultra Trail. Tandil, Arg", start: "2025-08-17", icon: <><RunIcon /><MountainIcon /></> },
     { title: "Heroes Raid Tandil. Tandil, Arg.", start: "2025-10-20", icon: <><RunIcon /><MountainIcon /></> },
     { title: "Gran Fondo 7 Lagos - Villa La Angostura", start: "2025-11-24", icon: <BikeIcon /> },
     { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <RunIcon /> },
+    { title: "Ironman 70.3 Pucon, Chile", start: "2026-01-11", icon: <><SwimIcon/><RunIcon /><BikeIcon /> </> },
   ];
 
   return (

@@ -4,7 +4,7 @@
             "carrera": "Maratón Mar del Plata",
             "ciudad": "Mar del Plata",
             "pais": "Argentina",
-            "distancia": "42km",
+            "distancia": "42k",
             "puesto_general": null,
             "puesto_categoria": null,
             "tiempo": "3h 45'"
@@ -15,7 +15,7 @@
             "carrera": "Triatlón Half",
             "ciudad": "Mar del Plata",
             "pais": "Argentina",
-            "distancia": "1.9km - 90km - 21.1km ",
+            "distancia": "1.9k - 90k - 21.1k ",
             "puesto_general": "12",
             "puesto_categoria": "2",
             "tiempo": null
@@ -24,7 +24,7 @@
             "carrera": "Maratón Buenos Aires",
             "ciudad": "Buenos Aires",
             "pais": "Argentina",
-            "distancia": "42.195km",
+            "distancia": "42k",
             "puesto_general": null,
             "puesto_categoria": null,
             "tiempo": "3h 02'"
@@ -33,7 +33,7 @@
             "carrera": "Correcaminata 5k Jano por Todos",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "3",
             "puesto_categoria": null,
             "tiempo": null
@@ -42,7 +42,7 @@
             "carrera": "Correcaminata 5k Andaa",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "3",
             "puesto_categoria": null,
             "tiempo": null
@@ -51,7 +51,7 @@
             "carrera": "Duatlón Short rural",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "5km - 20km - 2.5km",
+            "distancia": "5k - 20k - 2.5k",
             "puesto_general": "5",
             "puesto_categoria": "1",
             "tiempo": null
@@ -60,7 +60,7 @@
             "carrera": "Triatlón Short rural",
             "ciudad": "Cnel. Pringles",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": null,
             "puesto_categoria": "3",
             "tiempo": null
@@ -69,7 +69,7 @@
             "carrera": "Triatlón Short Tandil",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": "13",
             "puesto_categoria": "1",
             "tiempo": null
@@ -78,7 +78,7 @@
             "carrera": "Triatlón Short Azul",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": null,
             "puesto_categoria": "4",
             "tiempo": null
@@ -89,7 +89,7 @@
             "carrera": "Half Ironman 70.3",
             "ciudad": "Cozumel",
             "pais": "Mexico",
-            "distancia": "1.9km - 90km - 21.1km",
+            "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "9",
             "puesto_categoria": "7",
             "tiempo": null
@@ -98,7 +98,7 @@
             "carrera": "Duatlón Sprint",
             "ciudad": "Rosas Las Flores",
             "pais": "Argentina",
-            "distancia": "5km - 20km - 2.5km",
+            "distancia": "5k - 20k - 2.5k",
             "puesto_general": "3",
             "puesto_categoria": null,
             "tiempo": null
@@ -107,7 +107,7 @@
             "carrera": "Correcaminata 5k Boca",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "4",
             "puesto_categoria": null,
             "tiempo": null
@@ -116,7 +116,7 @@
             "carrera": "Maratón Rosario",
             "ciudad": "Rosario",
             "pais": "Argentina",
-            "distancia": "42km",
+            "distancia": "42k",
             "puesto_general": "21",
             "puesto_categoria": "4",
             "tiempo": "2h 51'"
@@ -125,7 +125,7 @@
             "carrera": "Correcaminata 5k Reinventar",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "1",
             "puesto_categoria": null,
             "tiempo": null
@@ -134,7 +134,7 @@
             "carrera": "Correcaminata 10k Cesuar",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "10km",
+            "distancia": "10k",
             "puesto_general": "2",
             "puesto_categoria": "2",
             "tiempo": null
@@ -143,7 +143,7 @@
             "carrera": "Duatlón Batalla de los Duatletas",
             "ciudad": "Miramar",
             "pais": "Argentina",
-            "distancia": "5km - 30km - 2.5km",
+            "distancia": "5k - 30k - 2.5k",
             "puesto_general": "11",
             "puesto_categoria": "1",
             "tiempo": null
@@ -152,7 +152,7 @@
             "carrera": "Medio Maratón 21k Buenos Aires",
             "ciudad": "Buenos Aires",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "342",
             "puesto_categoria": null,
             "tiempo": "1h 16'"
@@ -161,7 +161,7 @@
             "carrera": "Triatlón Sprint Mar del Plata",
             "ciudad": "Mar del Plata",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": "8",
             "puesto_categoria": "1",
             "tiempo": null
@@ -170,7 +170,7 @@
             "carrera": "Triatlón Short rural",
             "ciudad": "Rauch",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": "5",
             "puesto_categoria": "2",
             "tiempo": null
@@ -179,7 +179,7 @@
             "carrera": "Triatlón Short",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "750m - 20km - 5km",
+            "distancia": "750m - 20k - 5k",
             "puesto_general": "20",
             "puesto_categoria": "1",
             "tiempo": null
@@ -188,7 +188,7 @@
             "carrera": "10k Necochea",
             "ciudad": "Necochea",
             "pais": "Argentina",
-            "distancia": "10km",
+            "distancia": "10k",
             "puesto_general": "9",
             "puesto_categoria": "4",
             "tiempo": null
@@ -208,7 +208,7 @@
             "carrera": "Tandilia",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "11km",
+            "distancia": "11k",
             "puesto_general": "10",
             "puesto_categoria": null,
             "tiempo": "37' 38''"
@@ -217,7 +217,7 @@
             "carrera": "Correcaminata Cadral",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "1",
             "puesto_categoria": "1",
             "tiempo": null
@@ -226,7 +226,7 @@
             "carrera": "Heroes Raid Series",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "10km + 10km",
+            "distancia": "10k + 10k",
             "puesto_general": "1",
             "puesto_categoria": null,
             "tiempo": null
@@ -235,7 +235,7 @@
             "carrera": "Ironman Emilia-Romagna, Italia",
             "ciudad": "Emilia-Romagna",
             "pais": "Italia",
-            "distancia": "3800m - 180km - 42.2km",
+            "distancia": "3800m - 180k - 42.2k",
             "puesto_general": "35",
             "puesto_categoria": "9",
             "tiempo": "9h 08'"
@@ -244,7 +244,7 @@
             "carrera": "Half Ironman World Championship Lahti, Finlandia",
             "ciudad": "Lahti",
             "pais": "Finlandia",
-            "distancia": "1.9km - 90km - 21.1km",
+            "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "1184",
             "puesto_categoria": "176",
             "tiempo": "4h 40'"
@@ -253,7 +253,7 @@
             "carrera": "30k New Balance",
             "ciudad": "Buenos Aires",
             "pais": "Argentina",
-            "distancia": "30km",
+            "distancia": "30k",
             "puesto_general": "14",
             "puesto_categoria": "3",
             "tiempo": "1h 50'"
@@ -271,7 +271,7 @@
             "carrera": "21K Infinity",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "4",
             "puesto_categoria": null,
             "tiempo": null
@@ -289,7 +289,7 @@
             "carrera": "21k Cardos Trail",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "2",
             "puesto_categoria": null,
             "tiempo": null
@@ -298,7 +298,7 @@
             "carrera": "5k Roma",
             "ciudad": "Roma",
             "pais": "Italia",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "1",
             "puesto_categoria": "1",
             "tiempo": null
@@ -316,7 +316,7 @@
             "carrera": "Triatlón Half de la Costa",
             "ciudad": "Viedma",
             "pais": "Argentina",
-            "distancia": "1.9km - 90km - 21.1km",
+            "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "20",
             "puesto_categoria": "3",
             "tiempo": ""
@@ -325,7 +325,7 @@
             "carrera": "Triatlón Short",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "700m - 20km - 5km",
+            "distancia": "700m - 20k - 5k",
             "puesto_general": "11",
             "puesto_categoria": "1",
             "tiempo": ""
@@ -334,7 +334,7 @@
             "carrera": "Half Ironman 70.3",
             "ciudad": "Pucon",
             "pais": "Chile",
-            "distancia": "1.9km - 90km - 21.1km",
+            "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "21",
             "puesto_categoria": "4",
             "tiempo": ""
@@ -345,7 +345,7 @@
             "carrera": "La Etapa",
             "ciudad": "San Martin de los Andes",
             "pais": "Argentina",
-            "distancia": "33km 1700D+",
+            "distancia": "33k 1700D+",
             "puesto_general": "9",
             "puesto_categoria": "5",
             "tiempo": null
@@ -354,7 +354,7 @@
             "carrera": "Correcaminata Cadral",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "5km",
+            "distancia": "5k",
             "puesto_general": "2",
             "puesto_categoria": "1",
             "tiempo": "15:56"
@@ -372,7 +372,7 @@
             "carrera": "Major Maraton Chicago",
             "ciudad": "Chicago",
             "pais": "Estados Unidos",
-            "distancia": "42km",
+            "distancia": "42k",
             "puesto_general": "top 500",
             "puesto_categoria": null,
             "tiempo": "2h 41'"
@@ -381,7 +381,7 @@
             "carrera": "HI Race",
             "ciudad": "Sierras Bayas",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "2",
             "puesto_categoria": "2",
             "tiempo": null
@@ -390,7 +390,7 @@
             "carrera": "Ultra Trail Running",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "45 km",
+            "distancia": "45 k",
             "puesto_general": "2",
             "puesto_categoria": "1",
             "tiempo": null
@@ -399,7 +399,7 @@
             "carrera": "21k Boca de las Sierras",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "1",
             "puesto_categoria": null,
             "tiempo": null
@@ -408,7 +408,7 @@
             "carrera": "Duatlon Azul",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "3km - 20km - 3km",
+            "distancia": "3k - 20k - 3k",
             "puesto_general": "4",
             "puesto_categoria": "1",
             "tiempo": null
@@ -417,16 +417,16 @@
             "carrera": "Vuelta a los Bosques en parejas MTB.",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "60 km",
+            "distancia": "60 k",
             "puesto_general": "88",
             "puesto_categoria": null,
             "tiempo": null
         },
         {
-            "carrera": "Correcaminata 8km",
+            "carrera": "Correcaminata 8k",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "8 km",
+            "distancia": "8 k",
             "puesto_general": "5",
             "puesto_categoria": "1",
             "tiempo": null
@@ -435,7 +435,7 @@
             "carrera": "Duatlon Rauch.",
             "ciudad": "Rauch",
             "pais": "Argentina",
-            "distancia": "3km - 20km - 3km",
+            "distancia": "3k - 20k - 3k",
             "puesto_general": "4",
             "puesto_categoria": "1",
             "tiempo": null
@@ -453,7 +453,7 @@
             "carrera": "Tandil Adventure",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "20km 600D+",
+            "distancia": "20k 600D+",
             "puesto_general": "1",
             "puesto_categoria": "1",
             "tiempo": null
@@ -462,7 +462,7 @@
             "carrera": "Half Ironman 70.3",
             "ciudad": "San Juan",
             "pais": "Argentina",
-            "distancia": "1.9km - 90km - 21.1km",
+            "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "28",
             "puesto_categoria": "2",
             "tiempo": null
@@ -471,7 +471,7 @@
             "carrera": "Epic Patagonia",
             "ciudad": "Villa la Angostura",
             "pais": "Argentina",
-            "distancia": "50km 2800 D+",
+            "distancia": "50k 2800 D+",
             "puesto_general": "2",
             "puesto_categoria": "1",
             "tiempo": null
@@ -480,7 +480,7 @@
             "carrera": "Duatlon cross del pueblo",
             "ciudad": "Gonzalez Chavez",
             "pais": "Argentina",
-            "distancia": "4km - 30km - 4km",
+            "distancia": "4k - 30k - 4k",
             "puesto_general": "1",
             "puesto_categoria": "1",
             "tiempo": null
@@ -489,7 +489,7 @@
             "carrera": "Cruce Tandilia",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "14km + 14km (900 D+)",
+            "distancia": "14k + 14k (900 D+)",
             "puesto_general": "2",
             "puesto_categoria": "1",
             "tiempo": null
@@ -497,11 +497,20 @@
     ],
 
     "2025": [
+          {
+            "carrera": "Champa Ultra Race",
+            "ciudad": "Cordoba",
+            "pais": "Argentina",
+            "distancia": "42k 2600D+",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo":"5h 27'"
+        },
         {
             "carrera": "Travesía de los Cerros",
             "ciudad": "Villa La Angostura",
             "pais": "Argentina",
-            "distancia": "21k",
+            "distancia": "21k 1900D+",
             "puesto_general": "3",
             "puesto_categoria": "2",
             "tiempo":"2h 59'"
@@ -510,7 +519,7 @@
             "carrera": "Traileros Tandil",
             "ciudad": "Tandil",
             "pais": "Argentina",
-            "distancia": "10k",
+            "distancia": "10k 300D+",
             "puesto_general": "4",
             "puesto_categoria": "3",
             "tiempo":null
@@ -519,7 +528,7 @@
             "carrera": "Maraton",
             "ciudad": "Irving",
             "pais": "Texas, Estados Unidos",
-            "distancia": "42.2km",
+            "distancia": "42k",
             "puesto_general": "1",
             "puesto_categoria": "1",
             "tiempo":"2h 36'"
@@ -528,7 +537,7 @@
             "carrera": "Ironman 70.3",
             "ciudad": "Punta del Este",
             "pais": "Uruguay",
-            "distancia": "1500m - 90km - 21km",
+            "distancia": "1500m - 90k - 21k",
             "puesto_general": "33",
             "puesto_categoria": "5",
             "tiempo":"4h 27'"
@@ -537,7 +546,7 @@
             "carrera": "Run Altas Cumbres",
             "ciudad": "Villa Cura Brochero, Cordoba",
             "pais": "Argentina",
-            "distancia": "21km",
+            "distancia": "21k",
             "puesto_general": "3",
             "puesto_categoria": "1",
             "tiempo": null
@@ -546,7 +555,7 @@
             "carrera": "Triatlon Short",
             "ciudad": "Azul",
             "pais": "Argentina",
-            "distancia": "700m - 20km - 5km",
+            "distancia": "700m - 20k - 5k",
             "puesto_general": "10",
             "puesto_categoria": "2",
             "tiempo": null
