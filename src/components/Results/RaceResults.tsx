@@ -1,5 +1,6 @@
 import React from 'react';
 import data from '@/data/results.json';
+import Link from 'next/link';
 interface Carrera {
   carrera: string;
   ciudad: string;
@@ -8,6 +9,7 @@ interface Carrera {
   puesto_general: string | null;
   puesto_categoria: string | null;
   tiempo: string | null;
+  link?: string;
 }
 
 type Data = Record<string, Carrera[]>;
@@ -38,6 +40,7 @@ const RaceTable: React.FC = () => {
                     <th className="border border-gray-300 p-3">Puesto Categoría</th>
                     <th className="border border-gray-300 p-3">Distancia</th>
                     <th className="border border-gray-300 p-3">Tiempo</th>
+                    <th className="border border-gray-300 p-3">Web</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -50,6 +53,7 @@ const RaceTable: React.FC = () => {
                       <td className="border border-gray-300 p-3">{row.puesto_categoria ?? "-"}</td>
                       <td className="border border-gray-300 p-3">{row.distancia || "-"}</td>
                       <td className="border border-gray-300 p-3">{row.tiempo || "-"}</td>
+                      <td className="border border-gray-300 hover:text-red-700 p-3">{row.link ? <Link href={row.link} target='_blank' aria-label={row.carrera}>Link</Link> : "-"}</td>
                     </tr>
                   ))}
                 </tbody>

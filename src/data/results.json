@@ -348,7 +348,8 @@
             "distancia": "33k 1700D+",
             "puesto_general": "9",
             "puesto_categoria": "5",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://laetapa.com.ar/"
         },
         {
             "carrera": "Correcaminata Cadral",
@@ -366,7 +367,8 @@
             "distancia": "10k+10k",
             "puesto_general": "1",
             "puesto_categoria": "1",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://gruposafe.ar/"
         },
         {
             "carrera": "Major Maraton Chicago",
@@ -375,7 +377,8 @@
             "distancia": "42k",
             "puesto_general": "top 500",
             "puesto_categoria": null,
-            "tiempo": "2h 41'"
+            "tiempo": "2h 41'",
+            "link": "https://www.chicagomarathon.com/"
         },
         {
             "carrera": "HI Race",
@@ -384,7 +387,8 @@
             "distancia": "21k",
             "puesto_general": "2",
             "puesto_categoria": "2",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://www.instagram.com/hiracetrail/"
         },
         {
             "carrera": "Ultra Trail Running",
@@ -447,7 +451,8 @@
             "distancia": "42k",
             "puesto_general": "38",
             "puesto_categoria": "14",
-            "tiempo": "2h 41' 38''"
+            "tiempo": "2h 41' 38''",
+            "link": "https://lima42k.com.pe/"
         },
         {
             "carrera": "Tandil Adventure",
@@ -456,7 +461,8 @@
             "distancia": "20k 600D+",
             "puesto_general": "1",
             "puesto_categoria": "1",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://gruposafe.ar/"
         },
         {
             "carrera": "Half Ironman 70.3",
@@ -465,7 +471,8 @@
             "distancia": "1.9k - 90k - 21.1k",
             "puesto_general": "28",
             "puesto_categoria": "2",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://www.ironman.com/races/im703-san-juan/"
         },
         {
             "carrera": "Epic Patagonia",
@@ -474,7 +481,8 @@
             "distancia": "50k 2800 D+",
             "puesto_general": "2",
             "puesto_categoria": "1",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://epic-patagonia.com/"
         },
         {
             "carrera": "Duatlon cross del pueblo",
@@ -497,14 +505,15 @@
     ],
 
     "2025": [
-          {
+        {
             "carrera": "Champa Ultra Race",
-            "ciudad": "Cordoba",
+            "ciudad": "San Javier, Cordoba",
             "pais": "Argentina",
             "distancia": "42k 2600D+",
             "puesto_general": "1",
             "puesto_categoria": "1",
-            "tiempo":"5h 27'"
+            "tiempo": "5h 27'",
+            "link": "https://champaultrarace.com.ar/"
         },
         {
             "carrera": "Travesía de los Cerros",
@@ -513,7 +522,8 @@
             "distancia": "21k 1900D+",
             "puesto_general": "3",
             "puesto_categoria": "2",
-            "tiempo":"2h 59'"
+            "tiempo": "2h 59'",
+            "link": "https://travesiadeloscerros.com/"
         },
         {
             "carrera": "Traileros Tandil",
@@ -522,7 +532,8 @@
             "distancia": "10k 300D+",
             "puesto_general": "4",
             "puesto_categoria": "3",
-            "tiempo":null
+            "tiempo": null,
+            "link": "https://www.instagram.com/traileros.tandil/"
         },
         {
             "carrera": "Maraton",
@@ -531,7 +542,8 @@
             "distancia": "42k",
             "puesto_general": "1",
             "puesto_categoria": "1",
-            "tiempo":"2h 36'"
+            "tiempo": "2h 36'",
+            "link": "https://www.irvingmarathon.com/"
         },
         {
             "carrera": "Ironman 70.3",
@@ -540,7 +552,8 @@
             "distancia": "1500m - 90k - 21k",
             "puesto_general": "33",
             "puesto_categoria": "5",
-            "tiempo":"4h 27'"
+            "tiempo": "4h 27'",
+            "link": "https://www.ironman.com/im703-punta-del-este"
         },
         {
             "carrera": "Run Altas Cumbres",
@@ -549,7 +562,8 @@
             "distancia": "21k",
             "puesto_general": "3",
             "puesto_categoria": "1",
-            "tiempo": null
+            "tiempo": null,
+            "link": "https://runaltascumbres.com/"
         },
         {
             "carrera": "Triatlon Short",
@@ -558,8 +572,8 @@
             "distancia": "700m - 20k - 5k",
             "puesto_general": "10",
             "puesto_categoria": "2",
-            "tiempo": null
-        } 
-
+            "tiempo": null,
+            "link": "https://www.instagram.com/triatlonciudaddeazul/"
+        }
     ]
 }
