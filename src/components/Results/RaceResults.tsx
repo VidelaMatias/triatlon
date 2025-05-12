@@ -1,6 +1,7 @@
 import React from 'react';
 import data from '@/data/results.json';
 import Link from 'next/link';
+import TrophyIcon from '../trophyIcon';
 interface Carrera {
   carrera: string;
   ciudad: string;
@@ -16,7 +17,18 @@ type Data = Record<string, Carrera[]>;
 
 const RaceTable: React.FC = () => {
   if (!data || Object.keys(data).length === 0) return <div>No hay datos disponibles</div>;
-  const raceData : Data = data;
+  const raceData: Data = data;
+
+  const getPosition = (position: string | null) => {
+    if (position) {
+      if (position === "1")
+        return <div className='flex gap-2'>{position} <TrophyIcon /></div>
+      else
+       return position
+    } else
+      return "-"
+
+  }
 
   return (
     <div className="max-w-6xl mx-auto p-4">
@@ -49,7 +61,7 @@ const RaceTable: React.FC = () => {
                       <td className="border border-gray-300 p-3">{row.carrera}</td>
                       <td className="border border-gray-300 p-3">{row.ciudad || "-"}</td>
                       <td className="border border-gray-300 p-3">{row.pais}</td>
-                      <td className="border border-gray-300 p-3">{row.puesto_general ?? "-"}</td>
+                      <td className="border border-gray-300 p-3">{getPosition(row.puesto_general)}</td>
                       <td className="border border-gray-300 p-3">{row.puesto_categoria ?? "-"}</td>
                       <td className="border border-gray-300 p-3">{row.distancia || "-"}</td>
                       <td className="border border-gray-300 p-3">{row.tiempo || "-"}</td>
