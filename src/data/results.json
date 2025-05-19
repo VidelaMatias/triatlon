@@ -505,6 +505,16 @@
     ],
 
     "2025": [
+          {
+            "carrera": "Correcaminata Anda",
+            "ciudad": "Azul",
+            "pais": "Argentina",
+            "distancia": "5k",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": "16'10",
+            "link": null
+        },
         {
             "carrera": "Champa Ultra Race",
             "ciudad": "San Javier, Cordoba",
