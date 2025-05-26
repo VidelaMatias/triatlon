@@ -10,11 +10,14 @@ type Event = {
   icon: JSX.Element;
 };
 
-export default function Calendario() {
+export default function Calendar() {
   const events: Event[] = [
+    { title: "21k Series Tandil, Arg", start: "2025-06-21", icon: <><RunIcon /><MountainIcon /></> },
+    { title: "21k Azul, Arg", start: "2025-08-03", icon: <RunIcon /> },
     { title: "Tandil Ultra Trail. Tandil, Arg", start: "2025-08-17", icon: <><RunIcon /><MountainIcon /></> },
+      { title: "Maratón Buenos Aires, Arg", start: "2025-09-21", icon: <RunIcon /> },
     { title: "Heroes Raid Tandil. Tandil, Arg.", start: "2025-10-20", icon: <><RunIcon /><MountainIcon /></> },
-    { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <RunIcon /> },
+    { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <><RunIcon /><MountainIcon /></>  },
     { title: "Ironman 70.3 Pucon, Chile", start: "2026-01-11", icon: <><SwimIcon/><RunIcon /><BikeIcon /> </> },
   ];
 

@@ -4,6 +4,7 @@ import "@/styles/globals.scss";
 import Head from "next/head";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next"
+import PageTransitionLoader from "@/components/TransicionLoader/TransicionLoader";
 
 export default function MyApp({ Component, pageProps }: AppProps) {
     return (
@@ -13,8 +14,9 @@ export default function MyApp({ Component, pageProps }: AppProps) {
                 <meta key="description" name="description" content="Matias Videla Triatleta" />
             </Head>
             <Analytics />
+            <SpeedInsights />
             <Layout>
-                <SpeedInsights />
+                <PageTransitionLoader />
                 <Component {...pageProps} />
             </Layout>
         </>
