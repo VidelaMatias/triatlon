@@ -505,7 +505,26 @@
     ],
 
     "2025": [
-          {
+        {
+            "carrera": "Asics K21 kseries",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "21k",
+            "puesto_general": "3",
+            "puesto_categoria": "2",
+            "tiempo": "1h 33'",
+            "link":"https://argentina.kseries.com.ar/tandil/"
+        },
+        {
+            "carrera": "25k New Balance",
+            "ciudad": "Buenos Aires",
+            "pais": "Argentina",
+            "distancia": "25k",
+            "puesto_general": "15",
+            "puesto_categoria": "5",
+            "tiempo": "1h 29'"
+        },
+        {
             "carrera": "Correcaminata Anda",
             "ciudad": "Azul",
             "pais": "Argentina",
