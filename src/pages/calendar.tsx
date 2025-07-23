@@ -12,13 +12,11 @@ type Event = {
 
 export default function Calendar() {
   const events: Event[] = [
-    { title: "La Rustica,Sierras Bayas, Arg", start: "2025-07-27", icon: <><RunIcon /><MountainIcon /></> },
-    { title: "Tandil Ultra Trail. Tandil, Arg", start: "2025-08-17", icon: <><RunIcon /><MountainIcon /></> },
+    { title: "45K Tandil Ultra Trail. Tandil, Arg", start: "2025-08-17", icon: <><RunIcon /><MountainIcon /></> },
     { title: "21k Santiago de Chile, Chile.", start: "2025-08-31", icon: <RunIcon /> },
-      { title: "Maratón Buenos Aires, Arg", start: "2025-09-21", icon: <RunIcon /> },
-    { title: "Heroes Raid Tandil. Tandil, Arg.", start: "2025-10-20", icon: <><RunIcon /><MountainIcon /></> },
-    { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <><RunIcon /><MountainIcon /></>  },
-    { title: "Ironman 70.3 Pucon, Chile", start: "2026-01-11", icon: <><SwimIcon/><RunIcon /><BikeIcon /> </> },
+    { title: "42k Kseries - Villa La Angostura", start: "2025-11-07", icon: <><RunIcon /><MountainIcon /></> },
+    { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <><RunIcon /><MountainIcon /></> },
+    { title: "Ironman 70.3 Pucon, Chile", start: "2026-01-11", icon: <><SwimIcon /><RunIcon /><BikeIcon /> </> },
   ];
 
   return (

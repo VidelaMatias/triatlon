@@ -506,6 +506,26 @@
 
     "2025": [
         {
+            "carrera": "La rustica",
+            "ciudad": "Sierras Bayas",
+            "pais": "Argentina",
+            "distancia": "25km 900D+",
+            "puesto_general": "3",
+            "puesto_categoria": "1",
+            "tiempo": "2h 08'",
+            "link": ""
+        },
+        {
+            "carrera": "KM Vertical Trail de los Ciervos",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "1km 100m+",
+            "puesto_general": "4",
+            "puesto_categoria": "4",
+            "tiempo": "",
+            "link": ""
+        },
+        {
             "carrera": "Asics K21 kseries",
             "ciudad": "Tandil",
             "pais": "Argentina",
@@ -513,7 +533,7 @@
             "puesto_general": "3",
             "puesto_categoria": "2",
             "tiempo": "1h 33'",
-            "link":"https://argentina.kseries.com.ar/tandil/"
+            "link": "https://argentina.kseries.com.ar/tandil/"
         },
         {
             "carrera": "25k New Balance",
