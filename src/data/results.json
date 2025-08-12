@@ -506,6 +506,16 @@
 
     "2025": [
         {
+            "carrera": "Tandil Ultra Trail",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "45km 1400D+",
+            "puesto_general": "2",
+            "puesto_categoria": "1",
+            "tiempo": "3h 52'",
+            "link": ""
+        },
+        {
             "carrera": "La rustica",
             "ciudad": "Sierras Bayas",
             "pais": "Argentina",

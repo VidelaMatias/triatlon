@@ -21,10 +21,10 @@ const RaceTable: React.FC = () => {
 
   const getPosition = (position: string | null) => {
     if (position) {
-      if (position === "1")
+      if (position === "1" || position === "2" || position === "3")
         return <div className='flex gap-2'>{position} <TrophyIcon /></div>
       else
-       return position
+        return position
     } else
       return "-"
 

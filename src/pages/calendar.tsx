@@ -12,7 +12,6 @@ type Event = {
 
 export default function Calendar() {
   const events: Event[] = [
-    { title: "45K Tandil Ultra Trail. Tandil, Arg", start: "2025-08-17", icon: <><RunIcon /><MountainIcon /></> },
     { title: "21k Santiago de Chile, Chile.", start: "2025-08-31", icon: <RunIcon /> },
     { title: "42k Kseries - Villa La Angostura", start: "2025-11-07", icon: <><RunIcon /><MountainIcon /></> },
     { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <><RunIcon /><MountainIcon /></> },
