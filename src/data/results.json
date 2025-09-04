@@ -506,6 +506,16 @@
 
     "2025": [
         {
+            "carrera": "21k Santiago de Chile",
+            "ciudad": "Sgo. de Chile",
+            "pais": "Chile",
+            "distancia": "21k",
+            "puesto_general": "10",
+            "puesto_categoria": "6",
+            "tiempo": "1h 13'",
+            "link": ""
+        },
+        {
             "carrera": "Tandil Ultra Trail",
             "ciudad": "Tandil",
             "pais": "Argentina",

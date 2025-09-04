@@ -14,7 +14,7 @@ const recordsData: RecordCategory[] = [
     {
         title: "Ironman",
         data: [{ place: "Emilia Romagna, Italia", time: "9:08:13", year: 2023 }]
-    }, 
+    },
     {
         title: "Half Ironman 70.3",
         data: [
@@ -22,7 +22,8 @@ const recordsData: RecordCategory[] = [
             { place: "San Juan, Argentina", time: "4:23:02", year: 2024 },
             { place: "Lahti, Finlandia", time: "4:40:02", year: 2023 },
             { place: "Pucón, Chile", time: "4:37:37", year: 2023 },
-            { place: "Cozumel, Mexico", time: "4:34:03", year: 2022 }  
+            { place: "Cozumel, Mexico", time: "4:34:03", year: 2022 },
+            { place: "Mar del Plat, Argentina", time: "4:40:03", year: 2021 }
         ]
     },
     {
@@ -31,7 +32,9 @@ const recordsData: RecordCategory[] = [
     },
     {
         title: "45k Trail Running",
-        data: [{ place: "Tandil, Arg.", time: "3:48:16", elevation: "1500m", year: 2024 }]
+        data: [{ place: "Tandil, Arg.", time: "3:48:16", elevation: "1500m", year: 2024 },
+        { place: "Tandil, Arg.", time: "3:52:00", elevation: "1500m", year: 2025 }
+        ]
     },
     {
         title: "Maratón",
@@ -52,6 +55,7 @@ const recordsData: RecordCategory[] = [
     {
         title: "Medio Maratón",
         data: [
+            { place: "Santiago de Chile, Chile.", time: "1:13:15 (+140dn)", year: 2025 },
             { place: "Azul, Arg.", time: "1:14:50 (+200dn)", year: 2024 },
             { place: "Tandil, Arg.", time: "1:14:20", year: 2023 },
             { place: "Buenos Aires, Arg.", time: "1:16:25", year: 2022 }
