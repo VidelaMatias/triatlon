@@ -506,6 +506,25 @@
 
     "2025": [
         {
+            "carrera": "Heroes Raid Series",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "20k + 20k",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": null
+        },
+        {
+            "carrera": "8K Moreno y Arana",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "8k",
+            "puesto_general": "5",
+            "puesto_categoria": "2",
+            "tiempo": "",
+            "link": ""
+        },
+        {
             "carrera": "21k Santiago de Chile",
             "ciudad": "Sgo. de Chile",
             "pais": "Chile",
