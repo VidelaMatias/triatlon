@@ -506,6 +506,24 @@
 
     "2025": [
         {
+            "carrera": "K42",
+            "ciudad": "Villa La Angostura",
+            "pais": "Argentina",
+            "distancia": "42k 2300+",
+            "puesto_general": "22",
+            "puesto_categoria": "12",
+            "tiempo": "4h 17'"
+        },
+        {
+            "carrera": "Mountain Bike Rally Tandil BTT",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "52K 1600+",
+            "puesto_general": "56",
+            "puesto_categoria": "10",
+            "tiempo": null
+        },
+        {
             "carrera": "Heroes Raid Series",
             "ciudad": "Tandil",
             "pais": "Argentina",
