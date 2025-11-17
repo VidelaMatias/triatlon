@@ -506,6 +506,15 @@
 
     "2025": [
         {
+            "carrera": "Tandilia",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "11.1k",
+            "puesto_general": "14",
+            "puesto_categoria": "3",
+            "tiempo": "38' 40''"
+        },
+        {
             "carrera": "K42",
             "ciudad": "Villa La Angostura",
             "pais": "Argentina",
