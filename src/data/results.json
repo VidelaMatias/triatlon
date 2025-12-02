@@ -506,6 +506,16 @@
 
     "2025": [
         {
+            "carrera": "La Etapa",
+            "ciudad": "Villa La Angostura",
+            "pais": "Argentina",
+            "distancia": "33k 1500D+",
+            "puesto_general": "7",
+            "puesto_categoria": "7",
+            "tiempo": "2h 45'",
+            "link": "https://laetapa.com.ar/"
+        },
+        {
             "carrera": "Tandilia",
             "ciudad": "Tandil",
             "pais": "Argentina",

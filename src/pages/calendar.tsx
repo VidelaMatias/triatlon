@@ -12,7 +12,6 @@ type Event = {
 
 export default function Calendar() {
   const events: Event[] = [
-    { title: "La Etapa 33k - Villa La Angostura", start: "2025-11-30", icon: <><RunIcon /><MountainIcon /></> },
     { title: "Ironman 70.3 Pucon, Chile", start: "2026-01-11", icon: <><SwimIcon /><RunIcon /><BikeIcon /> </> },
     { title: "Everesting Challenge - Merlo San Luis", start: "2026-01-24", icon: <><RunIcon /><MountainIcon /> </> },
     { title: "Run VAC Altas cumbres, Cordoba", start: "2026-03-28", icon: <><RunIcon /><BikeIcon /> </> },
