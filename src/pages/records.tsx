@@ -18,6 +18,7 @@ const recordsData: RecordCategory[] = [
     {
         title: "Half Ironman 70.3",
         data: [
+            { place: "Pucón, Chile", time: "4:36:37", year: 2026 },
             { place: "Punta del Este, Uruguay", time: "4:27:02", year: 2025 },
             { place: "San Juan, Argentina", time: "4:23:02", year: 2024 },
             { place: "Lahti, Finlandia", time: "4:40:02", year: 2023 },

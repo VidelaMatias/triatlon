@@ -699,5 +699,24 @@
             "tiempo": null,
             "link": "https://www.instagram.com/triatlonciudaddeazul/"
         }
-    ]
+    ],
+     "2026": [     {
+            "carrera": "Half Ironman 70.3",
+            "ciudad": "Pucon",
+            "pais": "Chile",
+            "distancia": "1.9k - 90k - 21.1k",
+            "puesto_general": "52",
+            "puesto_categoria": "7",
+            "tiempo": "4h 36'"
+        },
+         {
+            "carrera": "Desafio Everesting",
+            "ciudad": "Merlo",
+            "pais": "San Luis, Argentina",
+            "distancia": "90km 4900+",
+            "puesto_general": "-",
+            "puesto_categoria": "-",
+            "tiempo": "12h 40'"
+        }]
+
 }
