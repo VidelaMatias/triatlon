@@ -700,7 +700,8 @@
             "link": "https://www.instagram.com/triatlonciudaddeazul/"
         }
     ],
-     "2026": [     {
+    "2026": [
+        {
             "carrera": "Half Ironman 70.3",
             "ciudad": "Pucon",
             "pais": "Chile",
@@ -709,7 +710,7 @@
             "puesto_categoria": "7",
             "tiempo": "4h 36'"
         },
-         {
+        {
             "carrera": "Desafio Everesting",
             "ciudad": "Merlo",
             "pais": "San Luis, Argentina",
@@ -717,6 +718,24 @@
             "puesto_general": "-",
             "puesto_categoria": "-",
             "tiempo": "12h 40'"
-        }]
-
+        },
+        {
+            "carrera": "Hi-Tec Tandil Adventure",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "21km",
+            "puesto_general": "3",
+            "puesto_categoria": "1",
+            "tiempo": "-"
+        },
+        {
+            "carrera": "Run Altas Cumbres - Vuelta Altas Cumbres",
+            "ciudad": "Cordoba",
+            "pais": "Argentina",
+            "distancia": "22km running 82km MTB",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": "-"
+        }
+    ]
 }
