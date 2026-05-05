@@ -702,6 +702,43 @@
     ],
     "2026": [
         {
+            "carrera": "Tandil Adventure",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "15km + 20km ",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": null,
+            "link": "https://gruposafe.ar/"
+        },
+        {
+            "carrera": "Maraton Boston",
+            "ciudad": "Boston",
+            "pais": "Estados Unidos",
+            "distancia": "42.2km",
+            "puesto_general": "610",
+            "puesto_categoria": "-",
+            "tiempo": "2h 36' 59'' "
+        },
+        {
+            "carrera": "Run Altas Cumbres - Vuelta Altas Cumbres",
+            "ciudad": "Cordoba",
+            "pais": "Argentina",
+            "distancia": "22km running 82km MTB",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": "-"
+        },
+        {
+            "carrera": "Hi-Tec Tandil Adventure",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "21km",
+            "puesto_general": "3",
+            "puesto_categoria": "1",
+            "tiempo": "-"
+        },
+        {
             "carrera": "Half Ironman 70.3",
             "ciudad": "Pucon",
             "pais": "Chile",
@@ -718,24 +755,6 @@
             "puesto_general": "-",
             "puesto_categoria": "-",
             "tiempo": "12h 40'"
-        },
-        {
-            "carrera": "Hi-Tec Tandil Adventure",
-            "ciudad": "Tandil",
-            "pais": "Argentina",
-            "distancia": "21km",
-            "puesto_general": "3",
-            "puesto_categoria": "1",
-            "tiempo": "-"
-        },
-        {
-            "carrera": "Run Altas Cumbres - Vuelta Altas Cumbres",
-            "ciudad": "Cordoba",
-            "pais": "Argentina",
-            "distancia": "22km running 82km MTB",
-            "puesto_general": "1",
-            "puesto_categoria": "1",
-            "tiempo": "-"
         }
     ]
 }

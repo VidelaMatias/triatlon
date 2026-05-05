@@ -40,6 +40,7 @@ const recordsData: RecordCategory[] = [
     {
         title: "Maratón",
         data: [
+            { place: "Boston, USA", time: "2:36:59", year: 2026 },
             { place: "Irving, Texas, USA", time: "2:36:00", year: 2025 },
             { place: "Chicago, USA", time: "2:41:20", year: 2024 },
             { place: "Lima, Peru", time: "2:41:38", year: 2024 },

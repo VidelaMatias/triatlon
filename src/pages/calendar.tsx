@@ -12,7 +12,7 @@ type Event = {
 
 export default function Calendar() {
   const events: Event[] = [
-    { title: "Boston Marathon, Boston, USA", start: "2026-04-22", icon: <><RunIcon /><BikeIcon /> </> },
+    { title: "KV Merlo, San Luis", start: "2026-06-05", icon: <><RunIcon /> <MountainIcon /></> },
     { title: "21k KSeries Tandil", start: "2026-06-14", icon: <><RunIcon /><MountainIcon /> </> },
     { title: "La Rustica, Olavarria", start: "2026-07-19", icon: <><RunIcon /><MountainIcon /> </> },
   ];
