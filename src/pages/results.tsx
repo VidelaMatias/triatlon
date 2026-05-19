@@ -1,10 +1,13 @@
 import Image from "next/image";
 import RaceResults from "@/components/Results/RaceResults";
+import foto3 from "@/images/foto3.jpg";
+import foto16 from "@/images/foto16.jpg";
+import foto19 from "@/images/foto19.jpg";
 
 const images = [
-  { src: require("@/images/foto3.jpg"), alt: "Imagen 1" },
-  { src: require("@/images/foto16.jpg"), alt: "Imagen 2" },
-  { src: require("@/images/foto19.jpg"), alt: "Imagen 3" },
+  { src: foto3, alt: "Imagen 1" },
+  { src: foto16, alt: "Imagen 2" },
+  { src: foto19, alt: "Imagen 3" },
 ];
 
 export default function Results() {

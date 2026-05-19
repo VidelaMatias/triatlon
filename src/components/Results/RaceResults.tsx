@@ -17,7 +17,6 @@ type Data = Record<string, Carrera[]>;
 
 const RaceTable: React.FC = () => {
   if (!data || Object.keys(data).length === 0) return <div>No hay datos disponibles</div>;
-  const raceData: Data = data;
 
   const getPosition = (position: string | null) => {
     if (position) {
@@ -34,8 +33,8 @@ const RaceTable: React.FC = () => {
     <div className="max-w-6xl mx-auto p-4">
       <h1 className="text-3xl font-bold text-center mb-6">Resultados de Carreras</h1>
 
-      {Object.keys(data).reverse().map((year: string) => {
-        const carreras = raceData[year];
+      {[...Object.keys(data)].reverse().map((year: string) => {
+        const carreras = (data as Data)[year];
 
         return (
           <div key={year} className="mb-8">

@@ -1,44 +1,41 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 export const useWindowSize = () => {
-  // Definimos un estado para almacenar las dimensiones de la ventana
   const [windowSize, setWindowSize] = useState({
-    width: window.innerWidth,
-    height: window.innerHeight,
+    width: typeof window !== 'undefined' ? window.innerWidth : 0,
+    height: typeof window !== 'undefined' ? window.innerHeight : 0,
   });
 
-  const handleResize = () => {
+  const handleResize = useCallback(() => {
     setWindowSize({
       width: window.innerWidth,
       height: window.innerHeight,
     });
-  };
+  }, []);
 
   useEffect(() => {
-    window.addEventListener("resize", handleResize);
-
+    window.addEventListener("resize", handleResize, { passive: true });
     return () => {
       window.removeEventListener("resize", handleResize);
     };
-  }, []); 
+  }, [handleResize]);
 
   return windowSize;
 };
 
-function getStorageValue(key:string, defaultValue:string) {
-  // getting stored value
-  const saved = localStorage.getItem(key)||'';
+function getStorageValue(key: string, defaultValue: string) {
+  if (typeof window === 'undefined') return defaultValue;
+  const saved = localStorage.getItem(key) || '';
   const initial = JSON.parse(saved);
   return initial || defaultValue;
 }
 
-export const useLocalStorage = (key:string, defaultValue:string) => {
+export const useLocalStorage = (key: string, defaultValue: string) => {
   const [value, setValue] = useState(() => {
     return getStorageValue(key, defaultValue);
   });
 
   useEffect(() => {
-    // storing input name
     localStorage.setItem(key, JSON.stringify(value));
   }, [key, value]);
 

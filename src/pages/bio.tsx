@@ -1,10 +1,5 @@
 import Link from "next/link";
-import dynamic from "next/dynamic";
-
-const BiographyComponent = dynamic(
-  () => import("../components/Biography/biography"),
-  { ssr: false }
-);
+import BiographyComponent from "../components/Biography/biography";
 
 const Biography = () => (
   <div>

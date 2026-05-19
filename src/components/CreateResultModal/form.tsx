@@ -19,15 +19,14 @@ export const Form = () => {
         result: ''
     }
 
-    const [isInvalid, setIsInvalid] = useState(false);
     const [isLoading, setIsLoading] = useState(false);
     const [result, setResult] = useState<Result>(initialState);
 
-    const handleSubmitForm = async (event: any) => {
+    const handleSubmitForm = async (event: React.MouseEvent<HTMLButtonElement>) => {
         event.preventDefault();
         setIsLoading(true);
         try {
-            axios({
+            await axios({
                 method: 'post',
                 url: 'http://localhost:3000/results',
                 headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
@@ -42,16 +41,9 @@ export const Form = () => {
         }
     }
 
-    const handleInputChange = (event: { target: { name: string; value: string; }; }) => {
-        const target = event.target;
-        const name = target.name;
-        const value = target.value.toString();
-        setResult({ ...result, [name]: value });
-        checkFormValidity();
-    }
-
-    const checkFormValidity = () => {
-        setIsInvalid(false)
+    const handleInputChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+        const { name, value } = event.target;
+        setResult(prev => ({ ...prev, [name]: value }));
     }
 
     return (
@@ -81,7 +73,7 @@ export const Form = () => {
                     <label htmlFor="result">Result</label>
                     <input id="result" name="result" type="text" className="my-2 rounded-sm border border-blue-400" value={result.result} onChange={handleInputChange}></input>
                 </div>
-                <button disabled={isInvalid || isLoading} type="button" onClick={handleSubmitForm} id="submitBtn" className="text-sm bg-white hover:opacity-50 rounded-sm h-5 flex items-center float-right w-auto p-4">Create</button>
+                <button disabled={isLoading} type="button" onClick={handleSubmitForm} id="submitBtn" className="text-sm bg-white hover:opacity-50 rounded-sm h-5 flex items-center float-right w-auto p-4">Create</button>
             </form>
         </div>
     )

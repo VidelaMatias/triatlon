@@ -2,7 +2,7 @@ type Record = {
     place: string;
     time: string;
     year: number;
-    elevation?: string; // Propiedad opcional
+    elevation?: string;
 };
 
 type RecordCategory = {
@@ -13,7 +13,9 @@ type RecordCategory = {
 const recordsData: RecordCategory[] = [
     {
         title: "Ironman",
-        data: [{ place: "Emilia Romagna, Italia", time: "9:08:13", year: 2023 }]
+        data: [
+            { place: "Emilia Romagna, Italia", time: "9:08:13", year: 2023 },
+        ],
     },
     {
         title: "Half Ironman 70.3",
@@ -24,19 +26,10 @@ const recordsData: RecordCategory[] = [
             { place: "Lahti, Finlandia", time: "4:40:02", year: 2023 },
             { place: "Pucón, Chile", time: "4:37:37", year: 2023 },
             { place: "Cozumel, Mexico", time: "4:34:03", year: 2022 },
-            { place: "Mar del Plat, Argentina", time: "4:40:03", year: 2021 }
-        ]
+            { place: "Mar del Plata, Argentina", time: "4:40:03", year: 2021 },
+        ],
     },
-    {
-        title: "50k Trail Running",
-        data: [{ place: "Epic Patagonia. Villa la Angostura.", time: "6:16:16", elevation: "2800m", year: 2024 }]
-    },
-    {
-        title: "45k Trail Running",
-        data: [{ place: "Tandil, Arg.", time: "3:48:16", elevation: "1500m", year: 2024 },
-        { place: "Tandil, Arg.", time: "3:52:00", elevation: "1500m", year: 2025 }
-        ]
-    },
+
     {
         title: "Maratón",
         data: [
@@ -47,53 +40,72 @@ const recordsData: RecordCategory[] = [
             { place: "Paris, Francia", time: "2:47:53", year: 2023 },
             { place: "Rosario, Arg.", time: "2:51:16", year: 2022 },
             { place: "Buenos Aires, Arg.", time: "3:02:53", year: 2021 },
-            { place: "Mar del Plata, Arg.", time: "3:44:59", year: 2019 }
-        ]
+            { place: "Mar del Plata, Arg.", time: "3:44:59", year: 2019 },
+        ],
     },
-    {
-        title: "30k running",
-        data: [{ place: "Buenos Aires, Arg.", time: "1:50:16", year: 2023 }]
-    },
+
     {
         title: "Medio Maratón",
         data: [
-            { place: "Santiago de Chile, Chile.", time: "1:13:15 (+140dn)", year: 2025 },
+            {
+                place: "Santiago de Chile, Chile.",
+                time: "1:13:15 (+140dn)",
+                year: 2025,
+            },
             { place: "Azul, Arg.", time: "1:14:50 (+200dn)", year: 2024 },
             { place: "Tandil, Arg.", time: "1:14:20", year: 2023 },
-            { place: "Buenos Aires, Arg.", time: "1:16:25", year: 2022 }
-        ]
-    }
+            { place: "Buenos Aires, Arg.", time: "1:16:25", year: 2022 },
+        ],
+    },
 ];
 
 export default function Records() {
     return (
-        <div className="p-5 lg:p-20">
-            <h1 className="text-3xl lg:text-5xl mb-4 text-center lg:text-start">Mejores tiempos</h1>
+        <div className='p-5 lg:p-20'>
+            <h1 className='text-3xl lg:text-5xl mb-2 text-center lg:text-start'>
+                Mejores tiempos
+            </h1>
+            <p className='text-gray-400 text-center lg:text-start mb-8 text-sm'>
+                Marcas personales por categoría · Mejor tiempo primero
+            </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-5">
+            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4'>
                 {recordsData.map(({ title, data }) => (
-                    <div key={title}>
-                        <h2 className="text-2xl text-textHover m-4">{title}</h2>
-                        <table className="table-auto border-collapse border w-full">
-                            <thead>
-                                <tr className="bg-slate-400">
-                                    <th className="p-2 text-left">Lugar</th>
-                                    <th className="p-2 text-left">Tiempo</th>
-                                    {data.some(d => d.elevation) && <th className="p-2 text-left">Desnivel</th>}
-                                    <th className="p-2 text-left">Año</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                {data.map(({ place, time, elevation, year }) => (
-                                    <tr key={`${place}-${year}`} className="border-t">
-                                        <td className="p-2">{place}</td>
-                                        <td className="p-2">{time}</td>
-                                        {elevation && <td className="p-2">{elevation}</td>}
-                                        <td className="p-2">{year}</td>
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
+                    <div
+                        key={title}
+                        className='rounded-xl border border-gray-700 overflow-hidden'>
+                        <div className='bg-bgsecondary px-5 py-3 border-b border-gray-700'>
+                            <h2 className='text-sm font-bold text-bgYellow uppercase tracking-wider'>
+                                {title}
+                            </h2>
+                        </div>
+                        <div className='divide-y divide-gray-800'>
+                            {data.map(({ place, time, elevation, year }, i) => (
+                                <div
+                                    key={`${place}-${year}`}
+                                    className='flex items-center justify-between px-5 py-4'>
+                                    <div className='flex-1 min-w-0 pr-3'>
+                                        {i === 0 && (
+                                            <span className='text-[10px] font-bold uppercase tracking-wider text-bgYellow bg-bgYellow/10 px-2 py-0.5 rounded-full mr-2'>
+                                                PR
+                                            </span>
+                                        )}
+                                        <p className='font-medium text-sm leading-snug mt-1'>
+                                            {place}
+                                        </p>
+                                        <p className='text-xs text-gray-400 mt-0.5'>
+                                            {year}
+                                            {elevation
+                                                ? ` · ${elevation} desnivel`
+                                                : ""}
+                                        </p>
+                                    </div>
+                                    <p className='text-2xl font-black text-bgYellow tabular-nums whitespace-nowrap'>
+                                        {time}
+                                    </p>
+                                </div>
+                            ))}
+                        </div>
                     </div>
                 ))}
             </div>

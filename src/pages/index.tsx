@@ -1,116 +1,307 @@
-import Image from 'next/image'
-import img1 from '@/images/foto24.jpg'
-import img2 from '@/images/trail.jpg'
-import img4 from '@/images/maraton1.jpg'
-import img5 from '@/images/maraton2.jpg'
-import img6 from '@/images/maraton3.jpg'
-import img7 from '@/images/img3.jpg'
-import Contact from '@/components/Contact/contact'
-import Link from 'next/link'
-import ArrowScrollToTop from '@/components/arrowScrollToTop/arrowScrollToTop'
-import { useEffect, useState } from 'react'
-import AnimatedContainer from '@/components/animatedContainer'
+import Image from "next/image";
+import img1 from "@/images/foto24.jpg";
+import img2 from "@/images/trail.jpg";
+import img4 from "@/images/maraton1.jpg";
+import img5 from "@/images/maraton2.jpg";
+import img6 from "@/images/maraton3.jpg";
+import img7 from "@/images/img3.jpg";
+import Contact from "@/components/Contact/contact";
+import Link from "next/link";
+import ArrowScrollToTop from "@/components/arrowScrollToTop/arrowScrollToTop";
+import { useEffect, useState } from "react";
+import AnimatedContainer from "@/components/animatedContainer";
+import SwimIcon from "@/components/swimIcon";
+import BikeIcon from "@/components/bikeIcon";
+import RunIcon from "@/components/runIcon";
+
+const stats = [
+    { value: "9:08", label: "Full Ironman" },
+    { value: "2:36", label: "Maratón (Boston)" },
+    { value: "2×", label: "World Major" },
+    { value: "7×", label: "Half Ironman 70.3" },
+    { value: "8", label: "Maratones" },
+];
+
+const disciplines = [
+    "Triatleta",
+    "Maratón",
+    "Trail Running",
+    "MTB & Ruta",
+    "Natación",
+];
 
 export default function Home() {
-  const [isVisible, setIsVisible] = useState(false);
+    const [isVisible, setIsVisible] = useState(false);
 
-  useEffect(() => {
-    window.addEventListener('scroll', toggleVisibility);
-    return () => {
-      window.removeEventListener('scroll', toggleVisibility);
-    };
-  }, []);
+    useEffect(() => {
+        let ticking = false;
+        const handleScroll = () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    setIsVisible(window.scrollY > window.innerHeight / 2);
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        };
+        window.addEventListener("scroll", handleScroll, { passive: true });
+        return () => {
+            window.removeEventListener("scroll", handleScroll);
+        };
+    }, []);
 
-  const toggleVisibility = () => {
-    if (window.scrollY > window.innerHeight / 2) {
-      setIsVisible(true);
-    } else {
-      setIsVisible(false);
-    }
-  };
+    return (
+        <div>
+            {/* Hero Section */}
+            <div className='relative flex items-center justify-center bg-fixed bg-initialParallax bg-contain lg:bg-cover h-64 lg:h-[40rem] bg-no-repeat'>
+                <div className='absolute inset-0 bg-gradient-to-b from-black/70 via-black/35 to-black/80' />
 
-  return (
+                {/* Desktop */}
+                <div className='relative z-10 text-center px-4 hidden lg:flex flex-col items-center gap-4'>
+                    <p className='text-bgYellow uppercase tracking-[0.45em] text-sm font-bold'>
+                        Triatleta · Maratonista · Trail Runner
+                    </p>
+                    <h1
+                        className='text-8xl font-black uppercase text-white leading-none'
+                        style={{ letterSpacing: "-0.02em" }}>
+                        MATIAS
+                        <br />
+                        VIDELA
+                    </h1>
+                    <p className='text-lg text-gray-300 font-light max-w-2xl'>
+                        Ironman Emilia Romagna&nbsp;&nbsp;·&nbsp;&nbsp;7× Half
+                        Ironman 70.3&nbsp;&nbsp;·&nbsp;&nbsp;Maratón Boston 2:36
+                    </p>
+                    <Link
+                        href='/bio'
+                        aria-label='Mi Historia'
+                        className='mt-2 inline-flex items-center bg-bgYellow text-black font-bold px-8 py-3 rounded-lg hover:bg-white transition-colors uppercase tracking-widest text-sm'>
+                        Mi Historia
+                    </Link>
+                </div>
 
-    <div>
-      <div className='flex items-center justify-center bg-fixed bg-initialParallax bg-contain lg:bg-cover h-48 lg:h-[40rem] bg-no-repeat'></div>
-
-      <AnimatedContainer>
-        <section id="biography-section" className='w-full flex flex-col lg:flex-row p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
-          <div className='flex flex-col w-full lg:w-1/2 gap-10 p-8 '>
-            <h1 className='text-4xl font-semibold text-center text-white'>Biografía</h1>
-            <div className='text-xl p-4 text-center'>
-              <ul>
-                <li>Triatleta</li>
-                <li>Maratón</li>
-                <li>Trail Running</li>
-                <li>MTB & Ruta</li>
-                <li>Natación</li>
-              </ul>
+                {/* Mobile */}
+                <div className='relative z-10 text-center px-4 flex flex-col items-center gap-2 lg:hidden'>
+                    <p className='text-bgYellow uppercase tracking-widest text-xs font-bold'>
+                        Triatleta · Maratonista · Trail
+                    </p>
+                    <h1 className='text-4xl font-black uppercase text-white leading-tight'>
+                        MATIAS VIDELA
+                    </h1>
+                    <Link
+                        href='/bio'
+                        aria-label='Mi Historia'
+                        className='mt-1 text-xs uppercase tracking-widest text-bgYellow underline'>
+                        Mi Historia
+                    </Link>
+                </div>
             </div>
-            <Link href={'/bio'} aria-label={'Leer Biografía'} className='buttonPrimary'>Leer Biografía</Link>
-          </div>
-          <div className='w-full lg:w-1/2 flex gap-2 flex-col lg:flex-row justify-around items-center'>
-            <div className='flex flex-col gap-2 justify-evenly items-center'>
-              <AnimatedContainer> <Image src={img7} width={250} alt="Bike" className='rounded-md' /> </AnimatedContainer>
-              <AnimatedContainer> <Image src={img2} width={250} alt="Tandil Adventure Image" className='rounded-md' /> </AnimatedContainer>
+
+            {/* Stats Strip */}
+            <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 bg-bgYellow text-black'>
+                {stats.map(({ value, label }) => (
+                    <div
+                        key={label}
+                        className='flex flex-col items-center justify-center py-5 border-r border-black/10 last:border-r-0'>
+                        <span className='text-3xl lg:text-4xl font-black tracking-tight tabular-nums'>
+                            {value}
+                        </span>
+                        <span className='text-xs uppercase tracking-wider font-bold mt-1 text-black/60'>
+                            {label}
+                        </span>
+                    </div>
+                ))}
             </div>
-            <AnimatedContainer><Image src={img1} width={300} alt="Ironman Finsher image" className='rounded-md' /> </AnimatedContainer>
-          </div>
-        </section>
-      </AnimatedContainer>
 
-      <section className=' flex items-center justify-center bg-initial md:bg-fixed bg-parallaxSwim bg-cover h-96'>
-        <h1 className='text-5xl text-textHover uppercase'>SWIM</h1>
-      </section>
+            {/* Biography Section */}
+            <AnimatedContainer>
+                <section
+                    id='biography-section'
+                    className='w-full flex flex-col lg:flex-row p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
+                    <div className='flex flex-col w-full lg:w-1/2 gap-8 p-8'>
+                        <h2 className='text-4xl font-semibold text-center text-white'>
+                            Biografía
+                        </h2>
+                        <div className='flex flex-wrap justify-center gap-2'>
+                            {disciplines.map((tag) => (
+                                <span
+                                    key={tag}
+                                    className='px-4 py-1.5 border border-bgYellow text-bgYellow rounded-full text-sm font-semibold'>
+                                    {tag}
+                                </span>
+                            ))}
+                        </div>
+                        <Link
+                            href={"/bio"}
+                            aria-label={"Leer Biografía"}
+                            className='buttonPrimary'>
+                            Leer Biografía
+                        </Link>
+                    </div>
+                    <div className='w-full lg:w-1/2 flex gap-2 flex-col lg:flex-row justify-around items-center'>
+                        <div className='flex flex-col gap-2 justify-evenly items-center'>
+                            <AnimatedContainer>
+                                <Image
+                                    src={img7}
+                                    width={250}
+                                    alt='Ciclismo de ruta'
+                                    className='rounded-md'
+                                />
+                            </AnimatedContainer>
+                            <AnimatedContainer>
+                                <Image
+                                    src={img2}
+                                    width={250}
+                                    alt='Trail running en Tandil'
+                                    className='rounded-md'
+                                />
+                            </AnimatedContainer>
+                        </div>
+                        <AnimatedContainer>
+                            <Image
+                                src={img1}
+                                width={300}
+                                alt='Llegada Ironman'
+                                className='rounded-md'
+                            />
+                        </AnimatedContainer>
+                    </div>
+                </section>
+            </AnimatedContainer>
 
-      <AnimatedContainer>
-        <section id="results-section" className='w-full grid grid-cols-1 md:grid-cols-3 gap-4 p-5 bg-bgprimary h-auto items-center'>
-          <div className='flex flex-col w-full gap-10 p-8'>
-            <h1 className='text-4xl font-semibold text-center text-white'>Tiempos</h1>
-            <h2 className='text-xl p-4 text-center'>¡Todos mis mejores tiempos en las distintas distancias!</h2>
-            <Link href={'/records'} aria-label={'Ir a Tiempos'} className='buttonPrimary'>Ir a Tiempos</Link>
-          </div>
-          <AnimatedContainer><Image src={img6} width={300} alt="Ironman Llegada image" className='rounded-md m-auto' /> </AnimatedContainer>
-          <div className='flex flex-col w-full gap-10 p-8 '>
-            <h1 className='text-4xl font-semibold text-center text-white'>Resultados</h1>
-            <h2 className='text-xl p-4 text-center'>Mira mis resultados obtenidos en competiciones de triatlón, ciclismo y running a nivel regional e internacional.</h2>
-            <Link href={'/results'} aria-label={'Ir a Resultados'} className='buttonPrimary'>Ir a Resultados</Link>
-          </div>
-        </section>
-      </AnimatedContainer>
+            {/* Swim Parallax */}
+            <section className='relative flex items-center justify-center bg-initial md:bg-fixed bg-parallaxSwim bg-cover h-96'>
+                <div className='absolute inset-0 bg-black/45' />
+                <div className='relative z-10 flex flex-col items-center gap-3'>
+                    <div className='scale-150 opacity-80 mb-1'>
+                        <SwimIcon />
+                    </div>
+                    <h2 className='text-5xl text-bgYellow uppercase font-black tracking-widest'>
+                        SWIM
+                    </h2>
+                </div>
+            </section>
 
-      <section className=' flex items-center justify-center bg-initial md:bg-fixed bg-parallaxBike bg-cover h-96'>
-        <h1 className='text-5xl text-textHover uppercase'>Bike</h1>
-      </section>
+            {/* Results & Records Section */}
+            <AnimatedContainer>
+                <section
+                    id='results-section'
+                    className='w-full grid grid-cols-1 md:grid-cols-3 gap-4 p-5 bg-bgprimary h-auto items-center'>
+                    <div className='flex flex-col w-full gap-6 p-8'>
+                        <h2 className='text-4xl font-semibold text-center text-white'>
+                            Tiempos
+                        </h2>
+                        <p className='text-lg p-4 text-center text-gray-300'>
+                            Todos mis mejores tiempos en las distintas
+                            distancias.
+                        </p>
+                        <Link
+                            href={"/records"}
+                            aria-label={"Ir a Tiempos"}
+                            className='buttonPrimary'>
+                            Ver Tiempos
+                        </Link>
+                    </div>
+                    <AnimatedContainer>
+                        <Image
+                            src={img6}
+                            width={300}
+                            alt='Llegada maratón'
+                            className='rounded-md m-auto'
+                        />
+                    </AnimatedContainer>
+                    <div className='flex flex-col w-full gap-6 p-8'>
+                        <h2 className='text-4xl font-semibold text-center text-white'>
+                            Resultados
+                        </h2>
+                        <p className='text-lg p-4 text-center text-gray-300'>
+                            Resultados en triatlón, ciclismo y running a nivel
+                            regional e internacional.
+                        </p>
+                        <Link
+                            href={"/results"}
+                            aria-label={"Ir a Resultados"}
+                            className='buttonPrimary'>
+                            Ver Resultados
+                        </Link>
+                    </div>
+                </section>
+            </AnimatedContainer>
 
-      <AnimatedContainer>
-        <section id="calendar-section" className='w-full flex flex-col lg:flex-row items-center p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
-          <AnimatedContainer><Image src={img5} width={300} alt="Ironman Image" className='rounded-md' /> </AnimatedContainer>
-          <div className='flex flex-col w-full gap-10 p-8 '>
-            <h1 className='text-4xl font-semibold text-center text-white'>Calendario</h1>
-            <h2 className='text-xl p-4 text-center'>Visita mi calendario de competencias</h2>
-            <Link href={'/calendar'} aria-label={'Ver Calendario'} className='buttonPrimary'>Ver Calendario</Link>
-          </div>
-          <AnimatedContainer><Image src={img4} width={300} alt="Ironman Llegada image" className='rounded-md' /> </AnimatedContainer>
-        </section>
-      </AnimatedContainer>
-      <AnimatedContainer>
+            {/* Bike Parallax */}
+            <section className='relative flex items-center justify-center bg-initial md:bg-fixed bg-parallaxBike bg-cover h-96'>
+                <div className='absolute inset-0 bg-black/45' />
+                <div className='relative z-10 flex flex-col items-center gap-3'>
+                    <div className='scale-150 opacity-80 mb-1'>
+                        <BikeIcon />
+                    </div>
+                    <h2 className='text-5xl text-bgYellow uppercase font-black tracking-widest'>
+                        BIKE
+                    </h2>
+                </div>
+            </section>
 
-        <section className='flex items-center justify-center bg-initial md:bg-fixed bg-parallaxRun bg-cover h-96'>
-          <h1 className='text-5xl text-textHover uppercase'>Run</h1>
-        </section>
-      </AnimatedContainer>
-      <AnimatedContainer>
-        <div className="w-full mb-4 flex xl:flex-row flex-col gap-10 items-center xl:items-start justify-around mt-8">
-          <Contact />
+            {/* Calendar Section */}
+            <AnimatedContainer>
+                <section
+                    id='calendar-section'
+                    className='w-full flex flex-col lg:flex-row items-center p-5 gap-3 bg-bgprimary lg:h-[530px] h-auto'>
+                    <AnimatedContainer>
+                        <Image
+                            src={img5}
+                            width={300}
+                            alt='Competencia Ironman'
+                            className='rounded-md'
+                        />
+                    </AnimatedContainer>
+                    <div className='flex flex-col w-full gap-6 p-8'>
+                        <h2 className='text-4xl font-semibold text-center text-white'>
+                            Calendario
+                        </h2>
+                        <p className='text-lg p-4 text-center text-gray-300'>
+                            Próximas competencias de la temporada.
+                        </p>
+                        <Link
+                            href={"/calendar"}
+                            aria-label={"Ver Calendario"}
+                            className='buttonPrimary'>
+                            Ver Calendario
+                        </Link>
+                    </div>
+                    <AnimatedContainer>
+                        <Image
+                            src={img4}
+                            width={300}
+                            alt='Llegada maratón'
+                            className='rounded-md'
+                        />
+                    </AnimatedContainer>
+                </section>
+            </AnimatedContainer>
+
+            {/* Run Parallax */}
+            <AnimatedContainer>
+                <section className='relative flex items-center justify-center bg-initial md:bg-fixed bg-parallaxRun bg-cover h-96'>
+                    <div className='absolute inset-0 bg-black/45' />
+                    <div className='relative z-10 flex flex-col items-center gap-3'>
+                        <div className='scale-150 opacity-80 mb-1'>
+                            <RunIcon />
+                        </div>
+                        <h2 className='text-5xl text-bgYellow uppercase font-black tracking-widest'>
+                            RUN
+                        </h2>
+                    </div>
+                </section>
+            </AnimatedContainer>
+
+            {/* Contact */}
+            <AnimatedContainer>
+                <div className='w-full mb-4 flex xl:flex-row flex-col gap-10 items-center xl:items-start justify-around mt-8'>
+                    <Contact />
+                </div>
+            </AnimatedContainer>
+
+            {isVisible && <ArrowScrollToTop />}
         </div>
-      </AnimatedContainer>
-
-      {isVisible && (
-        <ArrowScrollToTop />
-      )}
-
-    </div>
-
-  )
+    );
 }
