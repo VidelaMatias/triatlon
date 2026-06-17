@@ -702,6 +702,26 @@
     ],
     "2026": [
         {
+            "carrera": "Asics K21 kseries",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "22k 800D+",
+            "puesto_general": "4",
+            "puesto_categoria": "4",
+            "tiempo": "1h 34'",
+            "link": "https://argentina.kseries.com.ar/tandil/"
+        },
+        {
+            "carrera": "Nacional KV",
+            "ciudad": "Merlo",
+            "pais": "Argentina",
+            "distancia": "7km +1000m ",
+            "puesto_general": "15",
+            "puesto_categoria": "15",
+            "tiempo": null,
+            "link": ""
+        },
+        {
             "carrera": "Tandil Adventure",
             "ciudad": "Tandil",
             "pais": "Argentina",
