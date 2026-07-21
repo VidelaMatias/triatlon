@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "La rustica",
+            "ciudad": "Sierras Bayas",
+            "pais": "Argentina",
+            "distancia": "25k 900D+",
+            "puesto_general": "1",
+            "puesto_categoria": "1",
+            "tiempo": "2h 00''"
+        },
+        {
             "carrera": "Asics K21 kseries",
             "ciudad": "Tandil",
             "pais": "Argentina",

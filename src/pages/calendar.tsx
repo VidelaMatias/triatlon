@@ -37,8 +37,6 @@ const MONTH_ABBR = [
 ];
 
 const events: Event[] = [
-    { title: "La Rustica, Olavarria", start: "2026-07-19", iconType: "trail" },
-    { title: "21k Buenos Aires", start: "2026-08-23", iconType: "run" },
     { title: "Maraton Buenos Aires", start: "2026-09-20", iconType: "run" },
     {
         title: "K42, Villa la Angostura",
