@@ -38,11 +38,6 @@ const MONTH_ABBR = [
 
 const events: Event[] = [
     { title: "Maraton Buenos Aires", start: "2026-09-20", iconType: "run" },
-    {
-        title: "K42, Villa la Angostura",
-        start: "2026-11-05",
-        iconType: "trail",
-    },
     { title: "55K UTMB, Bariloche", start: "2026-11-20", iconType: "trail" },
     { title: "La Etapa, Bariloche", start: "2026-12-05", iconType: "trail" },
 ];

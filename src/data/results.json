@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "Tandil Ultra Trail",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "25k 900D+",
+            "puesto_general": "2",
+            "puesto_categoria": "2",
+            "tiempo": "1h 44''"
+        },
+        {
             "carrera": "La rustica",
             "ciudad": "Sierras Bayas",
             "pais": "Argentina",
