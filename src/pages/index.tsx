@@ -13,6 +13,7 @@ import AnimatedContainer from "@/components/animatedContainer";
 import SwimIcon from "@/components/swimIcon";
 import BikeIcon from "@/components/bikeIcon";
 import RunIcon from "@/components/runIcon";
+import UtmbIndex from "@/components/Utmb/utmbIndex";
 
 const stats = [
     { value: "9:08", label: "Full Ironman" },
@@ -112,6 +113,11 @@ export default function Home() {
                     </div>
                 ))}
             </div>
+
+            {/* UTMB Index Section */}
+            <AnimatedContainer>
+                <UtmbIndex />
+            </AnimatedContainer>
 
             {/* Biography Section */}
             <AnimatedContainer>
