@@ -37,9 +37,8 @@ const MONTH_ABBR = [
 ];
 
 const events: Event[] = [
-    { title: "Maraton Buenos Aires", start: "2026-09-20", iconType: "run" },
+    { title: "Tandilia", start: "2026-11-14", iconType: "run" },
     { title: "55K UTMB, Bariloche", start: "2026-11-20", iconType: "trail" },
-    { title: "La Etapa, Bariloche", start: "2026-12-05", iconType: "trail" },
 ];
 
 export default function Calendar() {

@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "Maratón Buenos Aires",
+            "ciudad": "Buenos Aires",
+            "pais": "Argentina",
+            "distancia": "42k",
+            "puesto_general": 35,
+            "puesto_categoria": 9,
+            "tiempo": "2h 35' 36''"
+        },
+        {
             "carrera": "10k New Balance",
             "ciudad": "Tandil",
             "pais": "Argentina",
