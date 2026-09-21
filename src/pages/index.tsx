@@ -17,10 +17,10 @@ import UtmbIndex from "@/components/Utmb/utmbIndex";
 
 const stats = [
     { value: "9:08", label: "Full Ironman" },
-    { value: "2:36", label: "Maratón (Boston)" },
-    { value: "2×", label: "World Major" },
+    { value: "2:35:34", label: "Maratón Bs As" },
+    { value: "2×", label: "World Marathon Major" },
     { value: "7×", label: "Half Ironman 70.3" },
-    { value: "8", label: "Maratones" },
+    { value: "9", label: "Maratones" },
 ];
 
 const disciplines = [
