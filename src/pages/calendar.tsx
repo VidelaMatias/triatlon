@@ -39,6 +39,7 @@ const MONTH_ABBR = [
 const events: Event[] = [
     { title: "Tandilia", start: "2026-11-14", iconType: "run" },
     { title: "55K UTMB, Bariloche", start: "2026-11-20", iconType: "trail" },
+    { title: "RUN VAC, Altas Cumbres", start: "2027-03-27", iconType: "trail" },
 ];
 
 export default function Calendar() {
@@ -70,8 +71,9 @@ export default function Calendar() {
                                 <p className='font-semibold leading-snug'>
                                     {title}
                                 </p>
-                                <p className='text-sm text-gray-400 mt-0.5 capitalize'>
-                                    {format(start, "long")}
+                                {/* Explicit locale: the default "device" locale renders English on the server */}
+                                <p className='text-sm text-gray-400 mt-0.5'>
+                                    {format(start, "long", "es")}
                                 </p>
                             </div>
                             <div className='flex gap-1 flex-shrink-0 opacity-70'>

@@ -5,6 +5,7 @@ import { ReactNode, useEffect } from "react";
 
 interface AnimatedCardProps {
   children: ReactNode;
+  className?: string;
 }
 
 const variants = {
@@ -19,7 +20,7 @@ const variants = {
   },
 };
 
-const AnimatedContainer: React.FC<AnimatedCardProps> = ({ children }) => {
+const AnimatedContainer: React.FC<AnimatedCardProps> = ({ children, className }) => {
   const controls = useAnimation();
   const [ref, inView] = useInView({
     threshold: 0.2,
@@ -35,6 +36,7 @@ const AnimatedContainer: React.FC<AnimatedCardProps> = ({ children }) => {
   return (
     <motion.div
       ref={ref}
+      className={className}
       initial="hidden"
       animate={controls}
       variants={variants}

@@ -60,6 +60,12 @@ const recordsData: RecordCategory[] = [
     },
 ];
 
+// "1:13:15 (+140dn)" -> seconds, ignoring any trailing note.
+const toSeconds = (time: string) => {
+    const [h, m, s] = time.split(" ")[0].split(":").map(Number);
+    return h * 3600 + m * 60 + s;
+};
+
 export default function Records() {
     return (
         <div className='p-5 lg:p-20'>
@@ -81,13 +87,13 @@ export default function Records() {
                             </h2>
                         </div>
                         <div className='divide-y divide-gray-800'>
-                            {data.map(({ place, time, elevation, year }, i) => (
+                            {[...data].sort((a, b) => toSeconds(a.time) - toSeconds(b.time)).map(({ place, time, elevation, year }, i) => (
                                 <div
                                     key={`${place}-${year}`}
                                     className='flex items-center justify-between px-5 py-4'>
                                     <div className='flex-1 min-w-0 pr-3'>
                                         {i === 0 && (
-                                            <span className='text-[10px] font-bold uppercase tracking-wider text-bgYellow bg-bgYellow/10 px-2 py-0.5 rounded-full mr-2'>
+                                            <span className='text-[10px] font-bold uppercase tracking-wider text-bgYellow bg-[rgb(255_238_4/0.12)] px-2 py-0.5 rounded-full mr-2'>
                                                 PR
                                             </span>
                                         )}

@@ -13,7 +13,7 @@ const highlights = [
 
 const BiographyComponent = () => {
     return (
-        <div className='p-5 lg:p-20 biography'>
+        <div className='p-5 lg:p-20 max-w-5xl mx-auto biography leading-relaxed [&>p]:mb-4'>
             <h1 className='text-3xl lg:text-5xl mb-2 text-center lg:text-start'>
                 Biografía
             </h1>

@@ -2,10 +2,9 @@ const CURRENT_YEAR = new Date().getFullYear();
 
 const Footer = () => {
     return (
-      <div id="footer" className="text-center w-full bg-secondary-background-blue p-10 flex">
-        <span className="font-semibold text-sm text-textPrimary m-auto">Matias Exequiel Videla - All Rights Reserved - {CURRENT_YEAR}</span>
-      </div>
+      <footer id="footer" className="text-center w-full border-t border-white/10 px-4 py-6 flex">
+        <span className="text-xs text-gray-400 m-auto">Matias Exequiel Videla - All Rights Reserved - {CURRENT_YEAR}</span>
+      </footer>
     );
   };
   export default Footer;
-  

@@ -12,6 +12,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
             <Head>
                 <title key="title">Matias Videla</title>
                 <meta key="description" name="description" content="Matias Videla Triatleta" />
+                <meta key="theme-color" name="theme-color" content="#424141" />
             </Head>
             <Analytics />
             <SpeedInsights />

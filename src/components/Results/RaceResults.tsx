@@ -2,6 +2,8 @@ import React from 'react';
 import data from '@/data/results.json';
 import Link from 'next/link';
 import TrophyIcon from '../trophyIcon';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faChevronDown } from '@fortawesome/free-solid-svg-icons';
 interface Carrera {
   carrera: string;
   ciudad: string;
@@ -15,12 +17,17 @@ interface Carrera {
 
 type Data = Record<string, Carrera[]>;
 
+// Positions may be stored as strings or numbers in results.json.
+const isPodium = (position: string | null) => ["1", "2", "3"].includes(String(position));
+const hasValue = (value: string | null): value is string => value != null && value !== "" && value !== "-";
+const formatPosition = (position: string) => /^\d+$/.test(String(position)) ? `#${position}` : position;
+
 const RaceTable: React.FC = () => {
   if (!data || Object.keys(data).length === 0) return <div>No hay datos disponibles</div>;
 
   const getPosition = (position: string | null) => {
     if (position) {
-      if (position === "1" || position === "2" || position === "3")
+      if (isPodium(position))
         return <div className='flex gap-2'>{position} <TrophyIcon /></div>
       else
         return position
@@ -33,14 +40,55 @@ const RaceTable: React.FC = () => {
     <div className="max-w-6xl mx-auto p-4">
       <h1 className="text-3xl font-bold text-center mb-6">Resultados de Carreras</h1>
 
-      {[...Object.keys(data)].reverse().map((year: string) => {
+      {[...Object.keys(data)].reverse().map((year: string, yearIndex: number) => {
         const carreras = (data as Data)[year];
 
         return (
-          <div key={year} className="mb-8">
-            <h2 className="text-2xl font-semibold text-center mb-4">Resultados {year}</h2>
+          <div key={year} className="mb-2 md:mb-8">
+            {/* Mobile: collapsible year (latest open) with one card per race instead of an 8-column table */}
+            <details open={yearIndex === 0} className="md:hidden group">
+              <summary className="sticky top-14 z-10 bg-bgprimary flex items-center justify-between gap-3 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                <h2 className="text-2xl font-semibold">Resultados {year}</h2>
+                <span className="flex items-center gap-2 text-sm text-gray-400">
+                  {carreras.length} carreras
+                  <FontAwesomeIcon icon={faChevronDown} className="transition-transform group-open:rotate-180" />
+                </span>
+              </summary>
+              <ul className="flex flex-col gap-3 pb-4">
+                {carreras.map((row: Carrera, index: number) => (
+                  <li key={index} className="rounded-xl border border-gray-700 p-4">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <p className="font-semibold leading-snug">{row.carrera}</p>
+                        <p className="text-sm text-gray-400 mt-0.5">{[row.ciudad, row.pais].filter(Boolean).join(", ")}</p>
+                      </div>
+                      {hasValue(row.puesto_general) && (
+                        <div className="shrink-0 text-right">
+                          <div className="flex items-center justify-end gap-1 text-xl font-black tabular-nums text-bgYellow whitespace-nowrap">
+                            {isPodium(row.puesto_general) && <TrophyIcon />}
+                            {formatPosition(row.puesto_general)}
+                          </div>
+                          <p className="text-[11px] uppercase tracking-wider text-gray-400">General</p>
+                        </div>
+                      )}
+                    </div>
+                    <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+                      {row.distancia && <span className="rounded-full bg-white/10 px-2.5 py-1">{row.distancia}</span>}
+                      {row.tiempo && <span className="rounded-full bg-white/10 px-2.5 py-1 font-semibold text-bgYellow tabular-nums">{row.tiempo}</span>}
+                      {hasValue(row.puesto_categoria) && <span className="rounded-full bg-white/10 px-2.5 py-1">Categoría {formatPosition(row.puesto_categoria)}</span>}
+                      {row.link && (
+                        <Link href={row.link} target='_blank' rel='noopener noreferrer' aria-label={row.carrera} className="ml-auto py-1 font-semibold text-bgYellow">
+                          Ver web ↗
+                        </Link>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </details>
 
-            <div className="overflow-x-auto">
+            <h2 className="hidden md:block text-2xl font-semibold text-center mb-4">Resultados {year}</h2>
+            <div className="hidden md:block overflow-x-auto">
               <table className="w-full border-collapse border border-gray-300 text-sm text-left">
                 <thead>
                   <tr className="bg-gray-100 text-gray-600 uppercase text-xs font-semibold">

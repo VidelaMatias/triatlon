@@ -1,15 +1,21 @@
 import Link from "next/link";
 
-const HeaderMobile = () => {
+interface HeaderMobileProps {
+  open: boolean;
+  links: { href: string; label: string; testId: string }[];
+  pathname: string | null;
+}
+
+const HeaderMobile = ({ open, links, pathname }: HeaderMobileProps) => {
 
   return (
-    <div id="mobile-menu" className="mobile-menu bg-bgsecondary hover:text-textHover text-center w-36 left-0 absolute top-11 rounded-br-md">
+    <div id="mobile-menu" className={`mobile-menu lg:hidden absolute inset-x-0 top-full bg-bgsecondary border-t border-white/10 shadow-xl ${open ? "" : "hidden"}`}>
       <ul>
-        <li><Link href="/" data-testid="inicio-link-mobile" className="navItemMobile">Inicio</Link></li>
-        <li><Link href="/bio" data-testid="biography-link-mobile" className="navItemMobile">Biografía</Link></li>
-        <li><Link href="/results" data-testid="results-link-mobile" className="navItemMobile">Resultados</Link></li>
-        <li><Link href="/calendar" data-testid="calendar-link-mobile" className="navItemMobile">Calendario</Link></li>
-        <li><Link href="/records" data-testid="records-link-mobile" className="navItemMobile">Tiempos</Link></li>
+        {links.map(({ href, label, testId }) => (
+          <li key={href}>
+            <Link href={href} data-testid={`${testId}-mobile`} aria-current={pathname === href ? "page" : undefined} className="navItemMobile">{label}</Link>
+          </li>
+        ))}
       </ul>
     </div>
   )

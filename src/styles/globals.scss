@@ -29,8 +29,9 @@ body {
     left: 50%;
     transform: translate(-50%, -50%);
 }
+/* min-h (not h) so the sticky header keeps working past the first screen */
 div#__next {
-    @apply h-full flex flex-col;
+    @apply min-h-full flex flex-col;
 }
 .main-container {
     flex: 1;
@@ -38,11 +39,11 @@ div#__next {
 
 /**Buttons**/
 .buttonPrimary {
-    @apply flex justify-center items-center text-black text-base font-semibold border-none bg-bgYellow m-auto mb-4 p-4 rounded-lg h-10 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
+    @apply flex justify-center items-center text-black text-base font-semibold border-none bg-bgYellow m-auto mb-4 px-6 rounded-lg h-11 active:scale-95 transition hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
 }
 
 .buttonSecondary {
-    @apply flex justify-center items-center text-white text-base font-semibold border-none p-4 bg-bgsecondary m-auto mb-4 rounded-lg h-10 hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
+    @apply flex justify-center items-center text-white text-base font-semibold border-none px-6 bg-bgsecondary m-auto mb-4 rounded-lg h-11 active:scale-95 transition hover:text-white hover:bg-buttonHover hover:border hover:border-solid hover:border-white;
 }
 
 /** INPUT */
@@ -90,9 +91,9 @@ table {
 }
 
 .navItemMobile {
-    @apply block text-sm px-2 text-textPrimary py-4 hover:text-textHover transition duration-300;
+    @apply block text-base font-semibold px-5 text-textPrimary py-4 border-b border-white/10 hover:text-textHover active:bg-white/5 aria-[current=page]:text-textHover transition duration-300;
 }
 
 .navItem {
-    @apply block mt-4 lg:inline-block lg:mt-0 text-textPrimary  font-medium hover:text-textHover mr-4;
+    @apply block mt-4 lg:inline-block lg:mt-0 text-textPrimary  font-medium hover:text-textHover aria-[current=page]:text-textHover mr-4;
 }

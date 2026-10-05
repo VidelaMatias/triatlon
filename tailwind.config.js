@@ -7,6 +7,10 @@ module.exports = {
     './components/**/*.{js,ts,jsx,tsx}',
     './public/**/*.{js,ts,jsx,tsx}',
   ],
+  // Avoid "sticky" hover styles after tapping on touch devices.
+  future: {
+    hoverOnlyWhenSupported: true,
+  },
 
   theme: {
     extend: {

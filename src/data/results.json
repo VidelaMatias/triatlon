@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "HI Race",
+            "ciudad": "Sierras Bayas",
+            "pais": "Argentina",
+            "distancia": "21k 600+",
+            "puesto_general": 1,
+            "puesto_categoria": 1,
+            "tiempo": "1h 29' "
+        },
+        {
             "carrera": "Maratón Buenos Aires",
             "ciudad": "Buenos Aires",
             "pais": "Argentina",
