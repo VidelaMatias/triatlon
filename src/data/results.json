@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "Tandilia",
+            "ciudad": "Tandil",
+            "pais": "Argentina",
+            "distancia": "11.1k",
+            "puesto_general": "13",
+            "puesto_categoria": "11",
+            "tiempo": "37' 28''"
+        },
+        {
             "carrera": "HI Race",
             "ciudad": "Sierras Bayas",
             "pais": "Argentina",

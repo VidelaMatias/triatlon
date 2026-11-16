@@ -37,9 +37,34 @@ const MONTH_ABBR = [
 ];
 
 const events: Event[] = [
-    { title: "Tandilia", start: "2026-11-14", iconType: "run" },
     { title: "55K UTMB, Bariloche", start: "2026-11-20", iconType: "trail" },
-    { title: "RUN VAC, Altas Cumbres", start: "2027-03-27", iconType: "trail" },
+    {
+        title: "RUN VAC, Altas Cumbres Cordoba",
+        start: "2027-03-27",
+        iconType: "trail",
+    },
+
+    { title: "Nacional KV, Merlo", start: "2027-06-04", iconType: "trail" },
+    {
+        title: "37K SHORT / Nacional, Merlo",
+        start: "2027-06-05",
+        iconType: "trail",
+    },
+    {
+        title: "RUN VAC, Altas Cumbres Cordoba",
+        start: "2027-03-27",
+        iconType: "trail",
+    },
+    {
+        title: "Ironman San Juan",
+        start: "2027-10-30",
+        iconType: "run",
+    },
+    {
+        title: "k42 Villa la Angostura",
+        start: "2027-11-06",
+        iconType: "trail",
+    },
 ];
 
 export default function Calendar() {
