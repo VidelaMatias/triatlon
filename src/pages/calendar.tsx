@@ -50,11 +50,7 @@ const events: Event[] = [
         start: "2027-06-05",
         iconType: "trail",
     },
-    {
-        title: "RUN VAC, Altas Cumbres Cordoba",
-        start: "2027-03-27",
-        iconType: "trail",
-    },
+
     {
         title: "Ironman San Juan",
         start: "2027-10-30",
