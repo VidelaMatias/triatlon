@@ -702,6 +702,15 @@
     ],
     "2026": [
         {
+            "carrera": "UTMB Bariloche",
+            "ciudad": "Bariloche",
+            "pais": "Argentina",
+            "distancia": "55k 2900+",
+            "puesto_general": "9",
+            "puesto_categoria": "1",
+            "tiempo": "6h 25'"
+        },
+        {
             "carrera": "Tandilia",
             "ciudad": "Tandil",
             "pais": "Argentina",

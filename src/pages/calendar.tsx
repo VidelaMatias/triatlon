@@ -37,7 +37,11 @@ const MONTH_ABBR = [
 ];
 
 const events: Event[] = [
-    { title: "55K UTMB, Bariloche", start: "2026-11-20", iconType: "trail" },
+    {
+        title: "Cruce Tandilia",
+        start: "2027-01-09",
+        iconType: "trail",
+    },
     {
         title: "RUN VAC, Altas Cumbres Cordoba",
         start: "2027-03-27",
